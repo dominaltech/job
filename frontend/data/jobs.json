@@ -1,6 +1,6 @@
 [
   {
-    "id": "job-816d4b6f",
+    "id": "job-4c8483e0",
     "title": "Sales Engineer",
     "company": "Butterfly Groups",
     "location": "KA, India",
@@ -12,7 +12,7 @@
     "job_link": "https://in.indeed.com/viewjob?jk=b798bffa8abfd053"
   },
   {
-    "id": "job-ffa0988e",
+    "id": "job-69fdc585",
     "title": "Engineer",
     "company": "IHCL",
     "location": "MH, India",
@@ -24,19 +24,19 @@
     "job_link": "https://in.indeed.com/viewjob?jk=68cdca6d453d6675"
   },
   {
-    "id": "job-b53269f4",
-    "title": "Manager – RM Procurement (EV Charger Installation)",
-    "company": "Shinewell",
-    "location": "KA, India",
+    "id": "job-30a863b8",
+    "title": "Sales Manager – PET Preform & Closure Machinery",
+    "company": "Tech-long Packaging Machinery India Pvt Ltd",
+    "location": "Remote, India",
     "job_type": "Fulltime",
     "experience": "Not specified",
-    "salary": "1000000.0 - 1500000.0 INR",
+    "salary": "100000.0 - 300000.0 INR",
     "posted_date": "Recently",
-    "description": "**Job Title:**\n\nManager – RM Procurement (EV Charger Installation)\n\n**Department:**\n\nProcurement / Supply Chain\n\n**Job Summary:**\n\nResponsible for end-to-end procurement of raw materials required for EV charger installations, ensuring timely availability, cost optimization, an...",
-    "job_link": "https://in.indeed.com/viewjob?jk=f85383606ff06705"
+    "description": "Sales Manager – PET Preform & Closure Machinery (India)\n\nLocation: Anywhere in India Reporting To: General Manager – Plastics Division Position Overview\n\nThe Sales Manager will be responsible for driving sales, business development, and market expansion for PET Preform Injecti...",
+    "job_link": "https://in.indeed.com/viewjob?jk=cc41529edf097e4d"
   },
   {
-    "id": "job-7d526d39",
+    "id": "job-9f197051",
     "title": "Technical Sales Engineer",
     "company": "Speed-O-Controls Pvt. Ltd",
     "location": "MH, India",
@@ -48,7 +48,7 @@
     "job_link": "https://in.indeed.com/viewjob?jk=dc9d099d931a3d11"
   },
   {
-    "id": "job-07a9f4b5",
+    "id": "job-ae201c64",
     "title": "Engineer Sales",
     "company": "Solray Solutions",
     "location": "GA, India",
@@ -60,7 +60,7 @@
     "job_link": "https://in.indeed.com/viewjob?jk=2eaf46ca583baf0b"
   },
   {
-    "id": "job-73905288",
+    "id": "job-0179a3d3",
     "title": "Electrical Engineer",
     "company": "Accor",
     "location": "MH, India",
@@ -72,19 +72,7 @@
     "job_link": "https://in.indeed.com/viewjob?jk=2df56a533d0be526"
   },
   {
-    "id": "job-1f3f0072",
-    "title": "Conga Developer",
-    "company": "Grovanta Tech",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "2376000.0 - 2376000.0 INR",
-    "posted_date": "Recently",
-    "description": "We are looking for an experienced Conga Developer to support the Wabtec project. The primary responsibility will be to migrate the existing Quote templates from DocuSign to Conga.\n\nThe resource should have:\n\n•⁠ ⁠Strong hands-on experience with Conga Composer / Conga document g...",
-    "job_link": "https://in.indeed.com/viewjob?jk=70e925801221d7b6"
-  },
-  {
-    "id": "job-a93d7042",
+    "id": "job-1476eebf",
     "title": "Software Tester / Software Developer (Career Gap Opportunity )",
     "company": "ELECTIAA",
     "location": "TN, India",
@@ -96,43 +84,19 @@
     "job_link": "https://in.indeed.com/viewjob?jk=dc4d64467f8133e1"
   },
   {
-    "id": "job-f12b12b7",
-    "title": "Full Stack Developer",
-    "company": "Deccancareer",
-    "location": "PY, India",
+    "id": "job-2ae27db4",
+    "title": "Conga Developer",
+    "company": "Grovanta Tech",
+    "location": "Remote, India",
     "job_type": "Fulltime",
     "experience": "Not specified",
-    "salary": "216000.0 - nan INR",
+    "salary": "2376000.0 - 2376000.0 INR",
     "posted_date": "Recently",
-    "description": "Roles & Responsibilities\n\n* Develop responsive and user-friendly web applications.\n\n* Work on both front-end and back-end development.\n\n* Develop and integrate REST APIs.\n\n* Work with databases and perform CRUD operations.\n\n* Write clean, reusable, and maintainable code.\n\n* Te...",
-    "job_link": "https://in.indeed.com/viewjob?jk=9a942037812c0fe1"
+    "description": "We are looking for an experienced Conga Developer to support the Wabtec project. The primary responsibility will be to migrate the existing Quote templates from DocuSign to Conga.\n\nThe resource should have:\n\n•⁠ ⁠Strong hands-on experience with Conga Composer / Conga document g...",
+    "job_link": "https://in.indeed.com/viewjob?jk=70e925801221d7b6"
   },
   {
-    "id": "job-876bc5ce",
-    "title": "Sales Engineer",
-    "company": "Monotech Engineers Pvt Ltd",
-    "location": "UP, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "30000.0 - 100000.0 INR",
-    "posted_date": "Recently",
-    "description": "URGENT HIRING - Sales Engineer (4 openings)\n\nCompany: Monotech Engineers Pvt Ltd\n\nLocation: Ghaziabad, Uttar Pradesh\n\nSalary: Rs 30,000 - Rs 1,00,000 per month (based on experience)\n\nMonotech Engineers Pvt Ltd is an engineering and manufacturing company with in-house precision...",
-    "job_link": "https://in.indeed.com/viewjob?jk=99ea68a4f224daf0"
-  },
-  {
-    "id": "job-b9f23c5a",
-    "title": "Electrical Engineer",
-    "company": "ICONIC BUSINESS SOLUTION LLP",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "nan - 800000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Key Responsibilities**\n\n* Study client specifications, electrical requirements and project documents for ACHE packages.\n\n* Prepare technical enquiries and specifications for electrical bought-out items including Axial Flow Fans, Motors, VFDs, Junction Boxes, Vibration Transm...",
-    "job_link": "https://in.indeed.com/viewjob?jk=06a553d5fd46564f"
-  },
-  {
-    "id": "job-64714910",
+    "id": "job-723c258a",
     "title": "International Sales Manager (USA Area)",
     "company": "Waterneer Biokube Technologies",
     "location": "RJ, India",
@@ -144,19 +108,55 @@
     "job_link": "https://in.indeed.com/viewjob?jk=7a772befb6f496cf"
   },
   {
-    "id": "job-15ba3af7",
-    "title": "Electrical Engineer (Fresher)",
-    "company": "Baid Power Services",
-    "location": "WB, India",
-    "job_type": "Nan",
+    "id": "job-06343b8f",
+    "title": "Electrical Engineer",
+    "company": "ICONIC BUSINESS SOLUTION LLP",
+    "location": "MH, India",
+    "job_type": "Fulltime",
     "experience": "Not specified",
-    "salary": "nan - nan nan",
+    "salary": "nan - 800000.0 INR",
     "posted_date": "Recently",
-    "description": "**Location**: Kolkata\n\n**Company**: Baid Power Services Pvt. Ltd. is a leading Manufacturer & Solution Provider in Healthcare Technology Solutions.\n\n**Department:** Electrical Engineering\n\n**Job Description:**\n\n* Assist in electrical installation, commissioning, maintenance, a...",
-    "job_link": "https://in.indeed.com/viewjob?jk=863de3572f283d74"
+    "description": "**Key Responsibilities**\n\n* Study client specifications, electrical requirements and project documents for ACHE packages.\n\n* Prepare technical enquiries and specifications for electrical bought-out items including Axial Flow Fans, Motors, VFDs, Junction Boxes, Vibration Transm...",
+    "job_link": "https://in.indeed.com/viewjob?jk=06a553d5fd46564f"
   },
   {
-    "id": "job-e31d8bb5",
+    "id": "job-59ad4c2e",
+    "title": "Manager – RM Procurement (EV Charger Installation)",
+    "company": "Shinewell",
+    "location": "KA, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "1000000.0 - 1500000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Job Title:**\n\nManager – RM Procurement (EV Charger Installation)\n\n**Department:**\n\nProcurement / Supply Chain\n\n**Job Summary:**\n\nResponsible for end-to-end procurement of raw materials required for EV charger installations, ensuring timely availability, cost optimization, an...",
+    "job_link": "https://in.indeed.com/viewjob?jk=1bd69c69f96bcea1"
+  },
+  {
+    "id": "job-a172685c",
+    "title": "Sales Engineer",
+    "company": "Monotech Engineers Pvt Ltd",
+    "location": "UP, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "30000.0 - 100000.0 INR",
+    "posted_date": "Recently",
+    "description": "URGENT HIRING - Sales Engineer (4 openings)\n\nCompany: Monotech Engineers Pvt Ltd\n\nLocation: Ghaziabad, Uttar Pradesh\n\nSalary: Rs 30,000 - Rs 1,00,000 per month (based on experience)\n\nMonotech Engineers Pvt Ltd is an engineering and manufacturing company with in-house precision...",
+    "job_link": "https://in.indeed.com/viewjob?jk=99ea68a4f224daf0"
+  },
+  {
+    "id": "job-d1d7d50f",
+    "title": "Technical Lead, Delivery and Pre-Sales",
+    "company": "MTechZilla",
+    "location": "MH, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "2500000.0 - nan INR",
+    "posted_date": "Recently",
+    "description": "**You will turn client conversations into software that ships on estimate**\n\nMTechZilla is a custom software development company with a team of 30+ in Pune. We build web, mobile, cloud and AI products for startups and businesses, primarily in the US and Europe, and have delive...",
+    "job_link": "https://in.indeed.com/viewjob?jk=7df7275a1bbecd75"
+  },
+  {
+    "id": "job-ac01733c",
     "title": "Consultant Solution Design",
     "company": "Infosys",
     "location": "KA, India",
@@ -168,16 +168,136 @@
     "job_link": "https://in.indeed.com/viewjob?jk=971a545b482d6f3c"
   },
   {
-    "id": "job-31eb41c5",
-    "title": "Technical Lead, Delivery and Pre-Sales",
-    "company": "MTechZilla",
+    "id": "job-2050ab2c",
+    "title": "Electrical Engineer (Fresher)",
+    "company": "Baid Power Services",
+    "location": "WB, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**Location**: Kolkata\n\n**Company**: Baid Power Services Pvt. Ltd. is a leading Manufacturer & Solution Provider in Healthcare Technology Solutions.\n\n**Department:** Electrical Engineering\n\n**Job Description:**\n\n* Assist in electrical installation, commissioning, maintenance, a...",
+    "job_link": "https://in.indeed.com/viewjob?jk=863de3572f283d74"
+  },
+  {
+    "id": "job-679aabc4",
+    "title": "Full Stack Developer",
+    "company": "Deccancareer",
+    "location": "PY, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "216000.0 - nan INR",
+    "posted_date": "Recently",
+    "description": "Roles & Responsibilities\n\n* Develop responsive and user-friendly web applications.\n\n* Work on both front-end and back-end development.\n\n* Develop and integrate REST APIs.\n\n* Work with databases and perform CRUD operations.\n\n* Write clean, reusable, and maintainable code.\n\n* Te...",
+    "job_link": "https://in.indeed.com/viewjob?jk=9a942037812c0fe1"
+  },
+  {
+    "id": "job-48779dde",
+    "title": "Business Development Executive – International Sales",
+    "company": "Intelligence Education & Technology Alliances",
+    "location": "Remote, India",
+    "job_type": "Parttime, fulltime, contract",
+    "experience": "Not specified",
+    "salary": "240000.0 - 1200000.0 INR",
+    "posted_date": "Recently",
+    "description": "# WE'RE HIRING! ## Target-Based Sales Agents | Global IETA \\*\\*We don't hire degrees. We hire people who deliver results.\\*\\* Are you a sales professional who knows how to turn conversations into customers? Do you enjoy chasing opportunities, closing deals and achieving ambiti...",
+    "job_link": "https://in.indeed.com/viewjob?jk=6533d7d8dfa75797"
+  },
+  {
+    "id": "job-229c720b",
+    "title": "Sr. Sales Engineer",
+    "company": "Messer Cutting Systems",
+    "location": "DL, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "650000.0 - 950000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Job Summary**\n\nWe are looking for a Sales Engineer to promote, manage and expand the sales of capital goods (preferably CNC Plasma/Laser Cutting Machines) in the assigned region. You will develop and implement sales strategies, build strong customer relationships and achieve...",
+    "job_link": "https://in.indeed.com/viewjob?jk=0218f5f85ef633d5"
+  },
+  {
+    "id": "job-55c66c87",
+    "title": "Engineer",
+    "company": "Eaton",
+    "location": "PY, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**What you’ll do:**\n-------------------\n\nWe are seeking an Sourcing Engineer with about 2 to 5 years of experience to support sourcing of key industrial commodities including mechanical/electrical/electronics commodities (Sheetmetal fabrication, Machining, Forging, Casting, Tr...",
+    "job_link": "https://in.indeed.com/viewjob?jk=644615324d7e6038"
+  },
+  {
+    "id": "job-5553d843",
+    "title": "LT & HT Panel Sales (B2B Sales)",
+    "company": "Equiturn Management Services",
+    "location": "UP, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "1000000.0 - 1200000.0 INR",
+    "posted_date": "Recently",
+    "description": "**ROLE OVERVIEW**\n-----------------\n\nWe are looking for a results-oriented Sales Representative to drive revenue growth across our target sectors, including Solar EPC, Industrial, Data Center, MEP, and related segments. The ideal candidate will bring an existing network and wo...",
+    "job_link": "https://in.indeed.com/viewjob?jk=dc98b29809733769"
+  },
+  {
+    "id": "job-a4ab71d3",
+    "title": "Senior Sales Engineer – Project Sales (HVAC & MEP)",
+    "company": "ABS General Solutions India Pvt Ltd",
+    "location": "RJ, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "500000.0 - 1200000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Job Description**\n\n**Senior Sales Engineer** – Project Sales (HVAC & MEP)\n\n**Company:** ABS General Solutions India Pvt. Ltd.  \n**Location:** Jaipur, Rajasthan  \n**Department:** Sales & Business Development  \n**Experience:** 5–10 Years  \n**Employment Type:** Full-Time\n\n**Abo...",
+    "job_link": "https://in.indeed.com/viewjob?jk=891c0531ab9d4a11"
+  },
+  {
+    "id": "job-a96864a2",
+    "title": "Pre-Sales Engineer",
+    "company": "Accveil Solutions pvt.ltd",
+    "location": "OR, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "30000.0 - 50000.0 INR",
+    "posted_date": "Recently",
+    "description": "* Deliver product demos and presentations to CXOs, DPOs, legal, IT, and compliance teams.\n* Understand client requirements and tailor demos to their industry and use cases.\n* Respond to RFPs, RFIs, and technical or compliance questionnaires.\n* Run proof-of-concept (POC) and pi...",
+    "job_link": "https://in.indeed.com/viewjob?jk=d1dff8ff0d3b7603"
+  },
+  {
+    "id": "job-615d0dbb",
+    "title": "Sales Engineer",
+    "company": "SOLITAIRE MACHINE TOOLS LIMITED",
+    "location": "GJ, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "25000.0 - 40000.0 INR",
+    "posted_date": "Recently",
+    "description": "We're seeking a results-driven Sales engineer to drive business growth by selling advanced machine tools (CNC, milling, turning,etc.)to industries like automotive, aerospace, and manufacturing. You'll combine technical expertise with sales acumen to consult, demo, and close de...",
+    "job_link": "https://in.indeed.com/viewjob?jk=25970976ecac393a"
+  },
+  {
+    "id": "job-6031c819",
+    "title": "Sr. QA Engineer",
+    "company": "G N Solutions Pvt. Ltd.",
     "location": "MH, India",
     "job_type": "Fulltime",
     "experience": "Not specified",
-    "salary": "2500000.0 - nan INR",
+    "salary": "1000000.0 - 1500000.0 INR",
     "posted_date": "Recently",
-    "description": "**You will turn client conversations into software that ships on estimate**\n\nMTechZilla is a custom software development company with a team of 30+ in Pune. We build web, mobile, cloud and AI products for startups and businesses, primarily in the US and Europe, and have delive...",
-    "job_link": "https://in.indeed.com/viewjob?jk=7df7275a1bbecd75"
+    "description": "**About the Organization:**\n\n**G N Solutions Pvt. Ltd.** is a trusted IT company providing state-of- the-art solutions, services and products to our clients spread across diverse domains and geographies. We are one of the privileged IBM Business Partners and have successfully ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=c93878677cbfe23d"
+  },
+  {
+    "id": "job-12340dd4",
+    "title": "Sales Engineer - Compressed Air System",
+    "company": "Shah Engineers And Consultants Pvt Ltd",
+    "location": "GJ, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "25000.0 - 35000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Location:** Surat, Gujarat\n\n**Experience:** Min 2 -5 Years\n\n**Timing:** 9:30 am to 6:30 pm\n\n**Required Skills:**\n\n* Education: Bechelor's degree in Mechanical/Business/Marketing or equivalent technical experience\n* Experience: 2-5 Years of experience in equipement sales in i...",
+    "job_link": "https://in.indeed.com/viewjob?jk=67767095d2d54069"
   },
   {
     "id": "job-bd502219",
@@ -204,30 +324,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=6b120d46850d44c1"
   },
   {
-    "id": "job-e2369664",
-    "title": "Sr. Sales Engineer",
-    "company": "Messer Cutting Systems",
-    "location": "DL, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "650000.0 - 950000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Job Summary**\n\nWe are looking for a Sales Engineer to promote, manage and expand the sales of capital goods (preferably CNC Plasma/Laser Cutting Machines) in the assigned region. You will develop and implement sales strategies, build strong customer relationships and achieve...",
-    "job_link": "https://in.indeed.com/viewjob?jk=0218f5f85ef633d5"
-  },
-  {
-    "id": "job-c0c45f89",
-    "title": "Engineer",
-    "company": "Eaton",
-    "location": "PY, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "**What you’ll do:**\n-------------------\n\nWe are seeking an Sourcing Engineer with about 2 to 5 years of experience to support sourcing of key industrial commodities including mechanical/electrical/electronics commodities (Sheetmetal fabrication, Machining, Forging, Casting, Tr...",
-    "job_link": "https://in.indeed.com/viewjob?jk=644615324d7e6038"
-  },
-  {
     "id": "job-aea24e28",
     "title": "Electrical Engineer",
     "company": "Hatsun Agro Product Ltd",
@@ -250,54 +346,6 @@
     "posted_date": "Recently",
     "description": "**Key Responsibilities:-**\n\n**1. Technical Skills**\n\n* Strong hands-on experience in Salesforce Development.\n* Experience with Salesforce Financial Services Cloud (FSC).\n* Expertise in Apex Classes, Triggers, Batch Apex, and Scheduled Apex.\n* Hands-on experience with Lightning...",
     "job_link": "https://in.indeed.com/viewjob?jk=02fdc06048215f6e"
-  },
-  {
-    "id": "job-ee2dac0b",
-    "title": "Senior Sales Engineer – Project Sales (HVAC & MEP)",
-    "company": "ABS General Solutions India Pvt Ltd",
-    "location": "RJ, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "500000.0 - 1200000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Job Description**\n\n**Senior Sales Engineer** – Project Sales (HVAC & MEP)\n\n**Company:** ABS General Solutions India Pvt. Ltd.  \n**Location:** Jaipur, Rajasthan  \n**Department:** Sales & Business Development  \n**Experience:** 5–10 Years  \n**Employment Type:** Full-Time\n\n**Abo...",
-    "job_link": "https://in.indeed.com/viewjob?jk=891c0531ab9d4a11"
-  },
-  {
-    "id": "job-f3bd2261",
-    "title": "Sr. QA Engineer",
-    "company": "G N Solutions Pvt. Ltd.",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "1000000.0 - 1500000.0 INR",
-    "posted_date": "Recently",
-    "description": "**About the Organization:**\n\n**G N Solutions Pvt. Ltd.** is a trusted IT company providing state-of- the-art solutions, services and products to our clients spread across diverse domains and geographies. We are one of the privileged IBM Business Partners and have successfully ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=c93878677cbfe23d"
-  },
-  {
-    "id": "job-6a29cf35",
-    "title": "Sales Engineer",
-    "company": "SOLITAIRE MACHINE TOOLS LIMITED",
-    "location": "GJ, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "25000.0 - 40000.0 INR",
-    "posted_date": "Recently",
-    "description": "We're seeking a results-driven Sales engineer to drive business growth by selling advanced machine tools (CNC, milling, turning,etc.)to industries like automotive, aerospace, and manufacturing. You'll combine technical expertise with sales acumen to consult, demo, and close de...",
-    "job_link": "https://in.indeed.com/viewjob?jk=25970976ecac393a"
-  },
-  {
-    "id": "job-6d1ea808",
-    "title": "LT & HT Panel Sales (B2B Sales)",
-    "company": "Equiturn Management Services",
-    "location": "UP, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "1000000.0 - 1200000.0 INR",
-    "posted_date": "Recently",
-    "description": "**ROLE OVERVIEW**\n-----------------\n\nWe are looking for a results-oriented Sales Representative to drive revenue growth across our target sectors, including Solar EPC, Industrial, Data Center, MEP, and related segments. The ideal candidate will bring an existing network and wo...",
-    "job_link": "https://in.indeed.com/viewjob?jk=dc98b29809733769"
   },
   {
     "id": "job-3e913761",
@@ -660,18 +708,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=c0418846d1f7d5bf"
   },
   {
-    "id": "job-d7c8dfb2",
-    "title": "Pre-Sales Engineer",
-    "company": "Accveil Solutions pvt.ltd",
-    "location": "OR, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "30000.0 - 50000.0 INR",
-    "posted_date": "Recently",
-    "description": "* Deliver product demos and presentations to CXOs, DPOs, legal, IT, and compliance teams.\n* Understand client requirements and tailor demos to their industry and use cases.\n* Respond to RFPs, RFIs, and technical or compliance questionnaires.\n* Run proof-of-concept (POC) and pi...",
-    "job_link": "https://in.indeed.com/viewjob?jk=d1dff8ff0d3b7603"
-  },
-  {
     "id": "job-ab17915f",
     "title": "GRADUATE PROJECT ENGINEERS – MULTIPLE DISCIPLINES",
     "company": "SSK BIZ CONSULTANTS",
@@ -682,18 +718,6 @@
     "posted_date": "Recently",
     "description": "* Assist senior engineers in coordinating day-to-day engineering and project activities.\n* Support the preparation, review, and maintenance of engineering drawings, specifications, calculations, and technical documents.\n* Coordinate with multidisciplinary engineering teams, in...",
     "job_link": "https://in.indeed.com/viewjob?jk=492ea6351b2714ee"
-  },
-  {
-    "id": "job-d1165c45",
-    "title": "Sales Engineer - Compressed Air System",
-    "company": "Shah Engineers And Consultants Pvt Ltd",
-    "location": "GJ, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "25000.0 - 35000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Location:** Surat, Gujarat\n\n**Experience:** Min 2 -5 Years\n\n**Timing:** 9:30 am to 6:30 pm\n\n**Required Skills:**\n\n* Education: Bechelor's degree in Mechanical/Business/Marketing or equivalent technical experience\n* Experience: 2-5 Years of experience in equipement sales in i...",
-    "job_link": "https://in.indeed.com/viewjob?jk=67767095d2d54069"
   },
   {
     "id": "job-f11616d4",
@@ -1174,29 +1198,5 @@
     "posted_date": "Recently",
     "description": "nan",
     "job_link": "https://www.linkedin.com/jobs/view/4486477875"
-  },
-  {
-    "id": "job-8fe392b5",
-    "title": "Zoho One Developer",
-    "company": "Webindia Inc",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "40000.0 - 60000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Role Overview**\n\nWe are hiring a **Zoho One Developer** to implement, customize, and connect Zoho applications based on our business requirements. You will build end-to-end workflows, automate manual processes, and ensure reliable data flow across Zoho and third-party tools....",
-    "job_link": "https://in.indeed.com/viewjob?jk=4d6e7be8c868d544"
-  },
-  {
-    "id": "job-48562335",
-    "title": "Purchase Manager ( Real Estate )",
-    "company": "S&N Products",
-    "location": "GA, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "1200000.0 - 1800000.0 INR",
-    "posted_date": "Recently",
-    "description": "Purchase Manager (Real Estate).\n\nLocation: Assagao, North Goa.\n\nIndustry: Real Estate / Construction.\n\nWorking Days: Monday to Saturday.\n\nAbout the Role.\n\nWe are looking for a proactive and detail-oriented Purchase Manager to manage procurement activities across our real estat...",
-    "job_link": "https://in.indeed.com/viewjob?jk=ac33bdb463d4396b"
   }
 ]
