@@ -1,6 +1,42 @@
 [
   {
-    "id": "job-0f8bb4d2",
+    "id": "job-11591b49",
+    "title": "National BM - Projects",
+    "company": "Aditya Birla Group",
+    "location": "MH, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "Designation: General Manager\n\nLocation: India Maharashtra Paragon Centre, Mumbai\n\nOrganization: Metals\n\n**Job Description:**\n--------------------\n\nJob Purpose\n\nLeading & Driving the sales function for Eternia Organization. Demand Generation & South Footprint Creation for the S...",
+    "job_link": "https://in.indeed.com/viewjob?jk=b3dc4d6747b8e5ce"
+  },
+  {
+    "id": "job-8488975f",
+    "title": "Product Engineer II",
+    "company": "Cadence Design Systems",
+    "location": "UP, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology.**\n-----------------------------------------------------------------------------------------------------------------\n\n**Cadence** is a pivotal leader in electronic de...",
+    "job_link": "https://in.indeed.com/viewjob?jk=f7591112491a3252"
+  },
+  {
+    "id": "job-2e58d728",
+    "title": "Oracle SOA Developer",
+    "company": "Ashra Technology",
+    "location": "KA, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "1500000.0 - 3800000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Short Job Description – Oracle SOA Developer**\n\n* **Experience:** 10–15 Years\n* **Billing:** Immediate\n\n**Required Skills:**\n\n* Strong expertise in **Oracle SOA Suite** (BPEL, Mediator, Technology Adapters).\n* Hands-on experience in **Oracle Integration Cloud (OIC)**.\n* Expe...",
+    "job_link": "https://in.indeed.com/viewjob?jk=d2721ab37bdfa53b"
+  },
+  {
+    "id": "job-831af329",
     "title": "Techno Commercial Engineer",
     "company": "Daulat ElectroPower Private Limited",
     "location": "CT, India",
@@ -12,7 +48,7 @@
     "job_link": "https://in.indeed.com/viewjob?jk=3062fa0818b075af"
   },
   {
-    "id": "job-0f67effb",
+    "id": "job-f048a8da",
     "title": "TECHNICAL SALES SPECIALIST - Freshers & upto 3 yrs exp",
     "company": "REIZEND PRIVATE LIMITED",
     "location": "KL, India",
@@ -24,43 +60,7 @@
     "job_link": "https://in.indeed.com/viewjob?jk=21d23f5f7a4dd5a2"
   },
   {
-    "id": "job-d7e0a3f4",
-    "title": "Marketing & Sales Executive – IT Products",
-    "company": "Web1Expert",
-    "location": "Remote, India",
-    "job_type": "Parttime, fulltime, contract",
-    "experience": "Not specified",
-    "salary": "9900.0 - 200000.0 INR",
-    "posted_date": "Recently",
-    "description": "**\\*\\* Remote / Work From Home**\n\n**\\*\\*Compensation**:\\*\\* Performance-Based Incentives\n\n**\\*\\*Opportunity:\\*\\*** Potential for a regular position based on performance\n\nWe are looking for a motivated and results-driven **\\*\\*Marketing & Sales Executive\\*\\*** to promote and se...",
-    "job_link": "https://in.indeed.com/viewjob?jk=6c04401c9478e5f0"
-  },
-  {
-    "id": "job-d66711f6",
-    "title": "Hydraulic sales Engineer",
-    "company": "HSM Hydro Control Pvt Ltd",
-    "location": "KA, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "50000.0 - 60000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Key Responsibilities**\n\n* **Business Development & Prospecting:** Identify and target new B2B clients, industrial accounts, and OEM prospects across sectors like Sugar, Cement, Tyree, construction, wind, mining, manufacturing, and agriculture.\n* **Technical Sizing & Solution...",
-    "job_link": "https://in.indeed.com/viewjob?jk=1c0d471d0914ed35"
-  },
-  {
-    "id": "job-cc83285a",
-    "title": "Project Engineer (MEP)",
-    "company": "3 D MULTITECH PRIVATE LIMITED",
-    "location": "DL, India",
-    "job_type": "Parttime",
-    "experience": "Not specified",
-    "salary": "700000.0 - 1000000.0 INR",
-    "posted_date": "Recently",
-    "description": "Looking for MEP ENGINEERS FOR DELHI NCR AND U.P PERSON SHOULD BE WELL EXPERIENCED AND ABLE TO LEARN MORE.\n\nPay: ₹700,000.00 - ₹1,000,000.00 per year\n\nWork Location: In person",
-    "job_link": "https://in.indeed.com/viewjob?jk=983a1f66e833a948"
-  },
-  {
-    "id": "job-d1d15b59",
+    "id": "job-0cda3914",
     "title": "Electrical Engineer",
     "company": "karnataka solution",
     "location": "KA, India",
@@ -72,7 +72,91 @@
     "job_link": "https://in.indeed.com/viewjob?jk=44d88b34f0d1c3b4"
   },
   {
-    "id": "job-d3460ffd",
+    "id": "job-17099611",
+    "title": "Marketing & Sales Executive – IT Products",
+    "company": "Web1Expert",
+    "location": "Remote, India",
+    "job_type": "Parttime, fulltime, contract",
+    "experience": "Not specified",
+    "salary": "9900.0 - 200000.0 INR",
+    "posted_date": "Recently",
+    "description": "**\\*\\* Remote / Work From Home**\n\n**\\*\\*Compensation**:\\*\\* Performance-Based Incentives\n\n**\\*\\*Opportunity:\\*\\*** Potential for a regular position based on performance\n\nWe are looking for a motivated and results-driven **\\*\\*Marketing & Sales Executive\\*\\*** to promote and se...",
+    "job_link": "https://in.indeed.com/viewjob?jk=6c04401c9478e5f0"
+  },
+  {
+    "id": "job-8335e3c8",
+    "title": "Project Engineer (MEP)",
+    "company": "3 D MULTITECH PRIVATE LIMITED",
+    "location": "DL, India",
+    "job_type": "Parttime",
+    "experience": "Not specified",
+    "salary": "700000.0 - 1000000.0 INR",
+    "posted_date": "Recently",
+    "description": "Looking for MEP ENGINEERS FOR DELHI NCR AND U.P PERSON SHOULD BE WELL EXPERIENCED AND ABLE TO LEARN MORE.\n\nPay: ₹700,000.00 - ₹1,000,000.00 per year\n\nWork Location: In person",
+    "job_link": "https://in.indeed.com/viewjob?jk=983a1f66e833a948"
+  },
+  {
+    "id": "job-d581850f",
+    "title": "Engineer - Program & Project Management",
+    "company": "HCLTech",
+    "location": "KA, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**Job Summary**\n---------------\n\nProject Manager\n\n**Key Responsibilities**\n------------------------\n\n**Skill Requirements**\n----------------------\n\n**Must Have Skill**\n-------------------\n\nProgram & Project Management\n\n**Good to Have Skill**\n----------------------\n\n**Other Req...",
+    "job_link": "https://in.indeed.com/viewjob?jk=cd365d53031bc795"
+  },
+  {
+    "id": "job-70e599fd",
+    "title": "Dental Product Specialist",
+    "company": "Scano",
+    "location": "DL, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "480000.0 - 620000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Dental Product Specialist (Sales)**\n\nOwn the sale end to end. Talk to dentists, show them what scanO can do, and close the deal.\n\nLOCATION - Pune/ Chennai / Hyderabad / Bangalore / (remote)\n\nWORK DAYS - Mon - Sat\n\nTYPE - Full-time\n\nCOMPENSATION - 4.8 to 9.6 LPA (Fixed + Ince...",
+    "job_link": "https://in.indeed.com/viewjob?jk=420d7a3f0a42f1b2"
+  },
+  {
+    "id": "job-c9702623",
+    "title": "Graduate Trainee Engineer",
+    "company": "Stone Shippers Ltd",
+    "location": "RJ, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "250000.0 - 350000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Key Responsibilities**\n\n* **Manpower Handling**: Supervise and allocate tasks to production workers. Ensure optimum manpower utilization across shifts. Monitor team performance and provide guidance as needed.\n* **Production Planning**: Execute daily and weekly production sch...",
+    "job_link": "https://in.indeed.com/viewjob?jk=a86478b4c8ab4387"
+  },
+  {
+    "id": "job-d1c62999",
+    "title": "Hydraulic sales Engineer",
+    "company": "HSM Hydro Control Pvt Ltd",
+    "location": "KA, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "50000.0 - 60000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Key Responsibilities**\n\n* **Business Development & Prospecting:** Identify and target new B2B clients, industrial accounts, and OEM prospects across sectors like Sugar, Cement, Tyree, construction, wind, mining, manufacturing, and agriculture.\n* **Technical Sizing & Solution...",
+    "job_link": "https://in.indeed.com/viewjob?jk=1c0d471d0914ed35"
+  },
+  {
+    "id": "job-b58dd5ee",
+    "title": "Instrumentation Engineer",
+    "company": "ZED ENGINEERS",
+    "location": "AS, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "18000.0 - 45000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Job Title: Instrumentation Engineer**\n\n**Project:** AMRUT Water Supply Project  \n**Location:** Assam  \n**Qualification:** Diploma / B.E. in Instrumentation, Electrical or Electronics Engineering  \n**Experience:** 2–5 Years\n\n**Job Description:**\n\nWe are looking for a skilled ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=05019dfc7489345d"
+  },
+  {
+    "id": "job-fe56dcc1",
     "title": "GET (Graduate Engineer Trainee)",
     "company": "SS Edutech",
     "location": "MH, India",
@@ -82,6 +166,138 @@
     "posted_date": "Recently",
     "description": "We are seeking a Graduate Engineer Trainee (GET) to join our Electric Vehicle (EV) division as a Battery Technician. The selected candidate will be trained and involved in hands-on activities related to EV battery assembly, testing, performance analysis, and maintenance. This ...",
     "job_link": "https://in.indeed.com/viewjob?jk=dfae3d74f7d240ec"
+  },
+  {
+    "id": "job-f8edfba7",
+    "title": "Field Sales Representative, Edtechs and Education, Google Cloud",
+    "company": "Google",
+    "location": "TS, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "Note: By applying to this position you will have an opportunity to share your preferred working location from the following: **Bengaluru, Karnataka, India; Hyderabad, Telangana, India**.\n\n### **Minimum qualifications:**\n\n* Bachelor's degree or equivalent practical experience.\n...",
+    "job_link": "https://in.indeed.com/viewjob?jk=834d4491cb96d847"
+  },
+  {
+    "id": "job-b4a59b67",
+    "title": "Application Engineer, Sales Support EMEA",
+    "company": "Valmet",
+    "location": "MH, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**Application Engineer, Sales Support EMEA - Help Customers Turn Technical Challenges into Practical Solutions**\n================================================================================================================\n\n  \n\n**Join a team where your technical expertise d...",
+    "job_link": "https://in.indeed.com/viewjob?jk=59b5a15abe9335b1"
+  },
+  {
+    "id": "job-e649c7f0",
+    "title": "Senior Engineer PPC",
+    "company": "Simplyfyd Solutions",
+    "location": "RJ, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "800000.0 - 1500000.0 INR",
+    "posted_date": "Recently",
+    "description": "Job Description  \n**Position:** Senior Engineer – Production Planning & Control (PPC)  \n**Industry:** Wire & Cable Manufacturing  \n**Location:** Neemrana, Rajasthan  \n**Experience:** Minimum 5 Years\n\nAbout the Company\n\nSone India Group of Industries is focused on innovation, e...",
+    "job_link": "https://in.indeed.com/viewjob?jk=dfd8c04bcce7fbf3"
+  },
+  {
+    "id": "job-19db6bb0",
+    "title": "Marketing Executive",
+    "company": "GUHA'S",
+    "location": "WB, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "nan - 20000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Job Description:**\n\nWe are hiring a Marketing Executive for UltraTech building products chemical division in Asansol. The candidate will be responsible for dealer visit, retailer development, order booking and sales growth in his assigned area.\n\n**Key Responsibilities:**\n\n* ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=364ac7d751b3a685"
+  },
+  {
+    "id": "job-0adcc318",
+    "title": "Sales Engineer",
+    "company": "Jain transmission i pvt ltd",
+    "location": "MP, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "12000.0 - 44000.0 INR",
+    "posted_date": "Recently",
+    "description": "JAIN TRANSMISSION (I) PVT LTD is manufacturer of industrial v belt , conveyor belt and gear boxes,\n\nPay: ₹12,000.00 - ₹44,000.00 per month\n\nBenefits:\n\n* Health insurance\n\nWork Location: In person",
+    "job_link": "https://in.indeed.com/viewjob?jk=d617a78c9f266023"
+  },
+  {
+    "id": "job-485b8c59",
+    "title": "Senior Webflow Developer (Full-Time / Remote)",
+    "company": "Patna Labs",
+    "location": "Remote, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "nan - 3600000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Senior Webflow Developer (Full-Time / Remote)**\n\nJob Type :- Full-Time\n\nWork Location :- Remote\n\nAnnual Compensation :- ₹36 LPA\n\nExperience Level :- Senior-Level\n\nJob Overview\n\nWe are looking for a highly skilled and experienced Senior Webflow Developer to lead the developme...",
+    "job_link": "https://in.indeed.com/viewjob?jk=7dff898d28c6faf8"
+  },
+  {
+    "id": "job-ce81b183",
+    "title": "Sales and Application Engineer",
+    "company": "Techno Toolings",
+    "location": "MH, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "303000.0 - 1070000.0 INR",
+    "posted_date": "Recently",
+    "description": "We are looking for a dynamic and technically inclined **Sales & Application Engineer** to drive business development, handle customer relationships, and provide technical support for machining applications.\n\n* Identify and develop new business opportunities across manufacturin...",
+    "job_link": "https://in.indeed.com/viewjob?jk=64c870b8cffaf70b"
+  },
+  {
+    "id": "job-2ef9222b",
+    "title": "Engineer Sales",
+    "company": "Solray Solutions",
+    "location": "GA, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "35000.0 - 45000.0 INR",
+    "posted_date": "Recently",
+    "description": "The Engineer – Sales is the Pai Kane Group’s front-line technical sales representative in the assigned territory, responsible for generating and closing business across the full power products portfolio: diesel and gas generator sets, LV switchboards and panels, distribution t...",
+    "job_link": "https://in.indeed.com/viewjob?jk=d64141dbc49551e0"
+  },
+  {
+    "id": "job-871a2285",
+    "title": "Senior Engineer - New Product Development",
+    "company": "Spark Enterprises",
+    "location": "TN, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "1500000.0 - 2500000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Role Description** The Senior Engineer – New Product Development will play a key role in designing and developing new training products and learning solutions for our client. The individual will collaborate with cross-functional teams, including instructional designers and s...",
+    "job_link": "https://in.indeed.com/viewjob?jk=95d67014296986ad"
+  },
+  {
+    "id": "job-3efcb151",
+    "title": "International Sales Executive - IT",
+    "company": "QPSG",
+    "location": "HR, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "80000.0 - 90000.0 INR",
+    "posted_date": "Recently",
+    "description": "Job Description – International IT Sales Executive\n\n**Location:** Karnal, Haryana  \n**Experience:** 5–8 Years  \n**Salary:** ₹80,000 – ₹90,000 per month  \n**Qualification:** Graduate (Any Stream)\n\nJob Summary\n\nWe are looking for an experienced International IT Sales Executive w...",
+    "job_link": "https://in.indeed.com/viewjob?jk=8fbfdd76b8dc6f0c"
+  },
+  {
+    "id": "job-bea8790c",
+    "title": "Sales Engineer - Industrial Automation",
+    "company": "SBS HR",
+    "location": "GJ, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "35000.0 - 60000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Contact: 7397535556/arthi@sbshr.com**  \n**Job Title** – Sales Engineer (PVD Coatings & Cutting Tools)  \n**Location:** Ahmedabad, Gujarat  \n**Experience:** 4–8 Years  \n**Qualification:** Diploma / B.E. / B.Tech in Mechanical, Metallurgy, Production Engineering or a related di...",
+    "job_link": "https://in.indeed.com/viewjob?jk=d8c086329af7c15f"
   },
   {
     "id": "job-b1fb4317",
@@ -96,30 +312,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=3f114129285bec9e"
   },
   {
-    "id": "job-172399d8",
-    "title": "Sales Engineer",
-    "company": "Jain transmission i pvt ltd",
-    "location": "MP, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "12000.0 - 44000.0 INR",
-    "posted_date": "Recently",
-    "description": "JAIN TRANSMISSION (I) PVT LTD is manufacturer of industrial v belt , conveyor belt and gear boxes,\n\nPay: ₹12,000.00 - ₹44,000.00 per month\n\nBenefits:\n\n* Health insurance\n\nWork Location: In person",
-    "job_link": "https://in.indeed.com/viewjob?jk=d617a78c9f266023"
-  },
-  {
-    "id": "job-a3f4c4c4",
-    "title": "Dental Product Specialist",
-    "company": "Scano",
-    "location": "DL, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "480000.0 - 620000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Dental Product Specialist (Sales)**\n\nOwn the sale end to end. Talk to dentists, show them what scanO can do, and close the deal.\n\nLOCATION - Pune/ Chennai / Hyderabad / Bangalore / (remote)\n\nWORK DAYS - Mon - Sat\n\nTYPE - Full-time\n\nCOMPENSATION - 4.8 to 9.6 LPA (Fixed + Ince...",
-    "job_link": "https://in.indeed.com/viewjob?jk=420d7a3f0a42f1b2"
-  },
-  {
     "id": "job-9df4caea",
     "title": "GET (Graduate Engineer Trainee)",
     "company": "ALCOI India Pvt. Ltd",
@@ -130,18 +322,6 @@
     "posted_date": "Recently",
     "description": "**Experience:**\n\n* 0-1 year\n\n**Qualification:**\n\n* Diploma/ B.Tech (Mech. / Civil)\n\n**Job Role:**\n\n* Taking inputs from the sales team members in the form of architect drawings for preparing the offers/ estimates.\n* Understanding the priority from the sales rep and presenting ...",
     "job_link": "https://in.indeed.com/viewjob?jk=9ce658c1a857e407"
-  },
-  {
-    "id": "job-b89987c9",
-    "title": "Graduate Trainee Engineer",
-    "company": "Stone Shippers Ltd",
-    "location": "RJ, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "250000.0 - 350000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Key Responsibilities**\n\n* **Manpower Handling**: Supervise and allocate tasks to production workers. Ensure optimum manpower utilization across shifts. Monitor team performance and provide guidance as needed.\n* **Production Planning**: Execute daily and weekly production sch...",
-    "job_link": "https://in.indeed.com/viewjob?jk=a86478b4c8ab4387"
   },
   {
     "id": "job-d5dad010",
@@ -156,18 +336,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=1902a0f4018f466c"
   },
   {
-    "id": "job-fb08de8c",
-    "title": "Senior Engineer PPC",
-    "company": "Simplyfyd Solutions",
-    "location": "RJ, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "800000.0 - 1500000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Description  \n**Position:** Senior Engineer – Production Planning & Control (PPC)  \n**Industry:** Wire & Cable Manufacturing  \n**Location:** Neemrana, Rajasthan  \n**Experience:** Minimum 5 Years\n\nAbout the Company\n\nSone India Group of Industries is focused on innovation, e...",
-    "job_link": "https://in.indeed.com/viewjob?jk=dfd8c04bcce7fbf3"
-  },
-  {
     "id": "job-4eee38ff",
     "title": "Graduate Engineer Trainee",
     "company": "Ericsson",
@@ -178,42 +346,6 @@
     "posted_date": "Recently",
     "description": "**Join our Team**\n-----------------\n\n**About this opportunity:**\n\nEricsson welcomes applications for the role of Integration Engineer. This key position is instrumental in managing our integration services. Accurately preparing, implementing, and executing test cases to verify...",
     "job_link": "https://in.indeed.com/viewjob?jk=fab5cc0ea608a44b"
-  },
-  {
-    "id": "job-17392012",
-    "title": "Sales and Application Engineer",
-    "company": "Techno Toolings",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "303000.0 - 1070000.0 INR",
-    "posted_date": "Recently",
-    "description": "We are looking for a dynamic and technically inclined **Sales & Application Engineer** to drive business development, handle customer relationships, and provide technical support for machining applications.\n\n* Identify and develop new business opportunities across manufacturin...",
-    "job_link": "https://in.indeed.com/viewjob?jk=64c870b8cffaf70b"
-  },
-  {
-    "id": "job-e49ad6f6",
-    "title": "Senior Webflow Developer (Full-Time / Remote)",
-    "company": "Patna Labs",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "nan - 3600000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Senior Webflow Developer (Full-Time / Remote)**\n\nJob Type :- Full-Time\n\nWork Location :- Remote\n\nAnnual Compensation :- ₹36 LPA\n\nExperience Level :- Senior-Level\n\nJob Overview\n\nWe are looking for a highly skilled and experienced Senior Webflow Developer to lead the developme...",
-    "job_link": "https://in.indeed.com/viewjob?jk=7dff898d28c6faf8"
-  },
-  {
-    "id": "job-bea7763d",
-    "title": "Engineer Sales",
-    "company": "Solray Solutions",
-    "location": "GA, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "35000.0 - 45000.0 INR",
-    "posted_date": "Recently",
-    "description": "The Engineer – Sales is the Pai Kane Group’s front-line technical sales representative in the assigned territory, responsible for generating and closing business across the full power products portfolio: diesel and gas generator sets, LV switchboards and panels, distribution t...",
-    "job_link": "https://in.indeed.com/viewjob?jk=d64141dbc49551e0"
   },
   {
     "id": "job-3362ba13",
@@ -240,18 +372,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=d4ed2e60ebdc2bac"
   },
   {
-    "id": "job-e10976ae",
-    "title": "International Sales Executive - IT",
-    "company": "QPSG",
-    "location": "HR, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "80000.0 - 90000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Description – International IT Sales Executive\n\n**Location:** Karnal, Haryana  \n**Experience:** 5–8 Years  \n**Salary:** ₹80,000 – ₹90,000 per month  \n**Qualification:** Graduate (Any Stream)\n\nJob Summary\n\nWe are looking for an experienced International IT Sales Executive w...",
-    "job_link": "https://in.indeed.com/viewjob?jk=8fbfdd76b8dc6f0c"
-  },
-  {
     "id": "job-6b6156e1",
     "title": "ELECTRICAL TESTING & COMMISSIONING ENGINEER",
     "company": "Avinyy Enterprises Pvt Ltd",
@@ -262,18 +382,6 @@
     "posted_date": "Recently",
     "description": "**Industry:** Data Center / Mission Critical Infrastructure  \n**Experience:** Minimum 8 Years  \n**Relevant Experience:** Preferable Data Center project  \n**Qualification:** B.E. / B.Tech / Diploma in Electrical Engineering  \n**Job Location:** All over India  \n**Employment Type...",
     "job_link": "https://in.indeed.com/viewjob?jk=6ba5c86daff32557"
-  },
-  {
-    "id": "job-421e0fc5",
-    "title": "Senior Engineer - New Product Development",
-    "company": "Spark Enterprises",
-    "location": "TN, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "1500000.0 - 2500000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Role Description** The Senior Engineer – New Product Development will play a key role in designing and developing new training products and learning solutions for our client. The individual will collaborate with cross-functional teams, including instructional designers and s...",
-    "job_link": "https://in.indeed.com/viewjob?jk=95d67014296986ad"
   },
   {
     "id": "job-6eda1253",
@@ -1090,113 +1198,5 @@
     "posted_date": "Recently",
     "description": "Applied Research International (ARI) Simulation is seeking a seasoned ex-Mariners with a passion for sales and business development in the simulation domain. This role is ideal for someone who has sailed and is now looking to leverage their experience to drive sales and client...",
     "job_link": "https://in.indeed.com/viewjob?jk=b6646879ab81ed45"
-  },
-  {
-    "id": "job-5454805b",
-    "title": "Pre-Sales Engineer",
-    "company": "Cineom Broadcast India Ltd",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "45000.0 - 70000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Position:** Assistant Manager – AV Pre-Sales & Solution Design\n\n**Experience:** 3 – 5 Years\n\n**Location:** Mumbai\n\n**Qualification:**\n\n· BE/B.Tech in Electronics, Electrical, Telecommunications, IT, Computer Science or related discipline\n\n· CTS (Certified Technology Speciali...",
-    "job_link": "https://in.indeed.com/viewjob?jk=f2545979ffa2419b"
-  },
-  {
-    "id": "job-6c3990cb",
-    "title": "Technical Project Manager",
-    "company": "mobifly",
-    "location": "HR, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "552282.5 - 2057695.5 INR",
-    "posted_date": "Recently",
-    "description": "**Job Title:** Technical Project Manager\n\n**Location:** Gurgaon (Work from Office)\n\nOnly apply for immediate joiner\n\n**Joining:** Immediate\n\nJob Summary\n\nWe are looking for an experienced Technical Project Manager to lead and manage software development projects, coordinate cr...",
-    "job_link": "https://in.indeed.com/viewjob?jk=321da0c0c9110501"
-  },
-  {
-    "id": "job-9dbe1f48",
-    "title": "Engineer",
-    "company": "L&T Technology Services Ltd.",
-    "location": "GJ, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "LTTS India\n\nVadodara\n\n**Job Description**\n\n\"5-10 years of experience with Degree in Instrumentation & Control Engineering having experience of:\n  \n  \nField Instrumentation Design: - Experience in preparation / review of following design deliverables;\n  \nDesign Basis, Instrumen...",
-    "job_link": "https://in.indeed.com/viewjob?jk=6257df4fe7a49ca5"
-  },
-  {
-    "id": "job-15f71da9",
-    "title": "GET",
-    "company": "ATUL AUTO LTD",
-    "location": "MH, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "**GET**\n-------\n\nAAL/G/1942331\n\n* Atul Auto Ltd.>Bhayla>R D>R&D\n* India>West>Maharashtra>Pune\n\n* Posted On 03 Dec 2026\n* End Date 30 Dec 2026\n* Required Experience 0 - 1 years\n\nRegister and\n\n**Basic Section**\n-----------------\n\nLevelTrainee\n\nDesignationTrainee-GET\n\n**Organisat...",
-    "job_link": "https://in.indeed.com/viewjob?jk=1829e6c8ee429a8b"
-  },
-  {
-    "id": "job-8c9bc1a2",
-    "title": "Sales Executive",
-    "company": "Prognova",
-    "location": "Coimbatore South, Tamil Nadu, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "nan",
-    "job_link": "https://www.linkedin.com/jobs/view/4498901759"
-  },
-  {
-    "id": "job-61708fe0",
-    "title": "Senior Software Engineer",
-    "company": "PAR Technology",
-    "location": "Jaipur, Rajasthan, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "nan",
-    "job_link": "https://www.linkedin.com/jobs/view/4481149916"
-  },
-  {
-    "id": "job-2203c66e",
-    "title": "Area Sales Executive",
-    "company": "Leap Industries",
-    "location": "Nellore, Andhra Pradesh, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "nan",
-    "job_link": "https://www.linkedin.com/jobs/view/4497117678"
-  },
-  {
-    "id": "job-fad0ec48",
-    "title": "Java Software Engineer",
-    "company": "Home Credit India",
-    "location": "Gurugram, Haryana, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "nan",
-    "job_link": "https://www.linkedin.com/jobs/view/4495468601"
-  },
-  {
-    "id": "job-a25f6021",
-    "title": "Sales executive - mangalore",
-    "company": "ELECTRICBUY",
-    "location": "Mangaluru, Karnataka, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "nan",
-    "job_link": "https://www.linkedin.com/jobs/view/4497120737"
   }
 ]
