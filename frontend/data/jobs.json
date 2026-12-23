@@ -1,6 +1,6 @@
 [
   {
-    "id": "job-0e6d6ae1",
+    "id": "job-664e05d4",
     "title": "java full stack frontend developer",
     "company": "GFMNOW",
     "location": "AP, India",
@@ -12,19 +12,7 @@
     "job_link": "https://in.indeed.com/viewjob?jk=576915b8c247695d"
   },
   {
-    "id": "job-98eeb29b",
-    "title": "DEVELOPER L3",
-    "company": "Wipro",
-    "location": "TN, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "**Job Title:** **DEVELOPER L3**\n===============================\n\nCity: Coimbatore\n\nState/Province: Tamil Nadu\n\nPosting Start Date: 12/23/26\n\nWipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting company focused on building innovativ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=db0f0a9dc961ba9d"
-  },
-  {
-    "id": "job-a9c29ba4",
+    "id": "job-c305ffcb",
     "title": "Developer",
     "company": "HCLTech",
     "location": "UP, India",
@@ -36,7 +24,7 @@
     "job_link": "https://in.indeed.com/viewjob?jk=c5db86c37b1bb8d7"
   },
   {
-    "id": "job-2334ae08",
+    "id": "job-609d15b2",
     "title": "Electrical Engineer fresher",
     "company": "HD Consortium India Limited",
     "location": "HP, India",
@@ -48,19 +36,19 @@
     "job_link": "https://in.indeed.com/viewjob?jk=22e6ed0b63f81942"
   },
   {
-    "id": "job-cf08951b",
-    "title": "Software Engineer_Full_Stack",
-    "company": "Bosch",
+    "id": "job-66129f73",
+    "title": "DEVELOPER L3",
+    "company": "Wipro",
     "location": "TN, India",
-    "job_type": "Fulltime",
+    "job_type": "Nan",
     "experience": "Not specified",
     "salary": "nan - nan nan",
     "posted_date": "Recently",
-    "description": "**Company Description**\n\n**Bosch Global Software Technologies Private Limited** is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+...",
-    "job_link": "https://in.indeed.com/viewjob?jk=d4374b191a109e59"
+    "description": "**Job Title:** **DEVELOPER L3**\n===============================\n\nCity: Coimbatore\n\nState/Province: Tamil Nadu\n\nPosting Start Date: 12/23/26\n\nWipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting company focused on building innovativ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=db0f0a9dc961ba9d"
   },
   {
-    "id": "job-e0863998",
+    "id": "job-37b42824",
     "title": "Job Title: VDI Engineer",
     "company": "Cito Techno",
     "location": "Remote, India",
@@ -72,7 +60,31 @@
     "job_link": "https://in.indeed.com/viewjob?jk=4939d88317191123"
   },
   {
-    "id": "job-b4a2396b",
+    "id": "job-461be6af",
+    "title": "Software Engineer_Full_Stack",
+    "company": "Bosch",
+    "location": "TN, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**Company Description**\n\n**Bosch Global Software Technologies Private Limited** is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+...",
+    "job_link": "https://in.indeed.com/viewjob?jk=d4374b191a109e59"
+  },
+  {
+    "id": "job-63a9981b",
+    "title": "Sales Engineer",
+    "company": "Plasma Induction (India) Pvt. Ltd.",
+    "location": "WB, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "40000.0 - 75000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Education:**\n\nEngineer (Electrical) shall be Preferred\n\nLocation - Kolkata\n\nRoles and Responsibility :\n\n* Understanding the target markets, including industry, company, company contacts and convert them in business\n* Lead generation and handling technical and commercial quer...",
+    "job_link": "https://in.indeed.com/viewjob?jk=c5dd40653260e691"
+  },
+  {
+    "id": "job-520612f0",
     "title": "Product Engineer",
     "company": "ANTINO LABS PRIVATE LIMITED",
     "location": "HR, India",
@@ -82,6 +94,210 @@
     "posted_date": "Recently",
     "description": "**About Antino**\n\nAntino is a global IT Digital Transformation Services and AI Consulting company delivering innovative software engineering, enterprise solutions and AI-powered technologies across India, the United States, Canada and the UAE.\n\nKnown for its execution reliabil...",
     "job_link": "https://in.indeed.com/viewjob?jk=33195b2cc0f77db6"
+  },
+  {
+    "id": "job-a1768b10",
+    "title": "SAP CPI Developer",
+    "company": "Khoj Information Technology, Inc.",
+    "location": "Remote, India",
+    "job_type": "Contract",
+    "experience": "Not specified",
+    "salary": "nan - 2500000.0 INR",
+    "posted_date": "Recently",
+    "description": "Key responsibilities\n\n* Integration flows: Develop and maintain iFlows in SAP CPI, connecting SAP and non-SAP\n\napplications with synchronous and asynchronous patterns.\n\n* Adapters: Configure SFTP, SOAP, REST, HTTP, OData, IDoc and JDBC.\n\n* Mapping: Build graphical message mapp...",
+    "job_link": "https://in.indeed.com/viewjob?jk=74fb52739eda953d"
+  },
+  {
+    "id": "job-f1d55ca6",
+    "title": "Developer I",
+    "company": "United Airlines",
+    "location": "KA, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "Achieving our goals starts with supporting yours. With operations spanning over 50 countries and service to more than 120 international destinations, United invites you to be part of a global network that connects people, cultures, and ideas.\n\nAs a member of our international ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=dfa3f6c93d07f71d"
+  },
+  {
+    "id": "job-3fc179e1",
+    "title": "Product Engineer - Full Stack Developer",
+    "company": "GENUS DEPARTMENTAL STORE",
+    "location": "DL, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "480000.0 - 650000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Why this role exists**\n\nWe are building a production-grade SaaS used by manufacturing teams to monitor and improve operations. We are looking for a strong engineer who wants to grow into a product-thinking role and already has experience guiding other developers. This role s...",
+    "job_link": "https://in.indeed.com/viewjob?jk=d6abfd0764cb3fe4"
+  },
+  {
+    "id": "job-ee1bb8f9",
+    "title": "Engineer Validation",
+    "company": "Mahindra & Mahindra Ltd",
+    "location": "TN, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**Responsibilities & Key Deliverables**\n---------------------------------------\n\n1) Planning, execution, analysis and reporting of complete vehicle tests wrt Functional, Performance and Durability degradation.\n  \n2) Periodic Measurements, analysis and life prediction of vehicl...",
+    "job_link": "https://in.indeed.com/viewjob?jk=4a75bb2ef3d5dfa8"
+  },
+  {
+    "id": "job-cd0d0a10",
+    "title": "Full Stack Developer - Java / Spring boot/ Java Script",
+    "company": "Transdigital Technology Services",
+    "location": "MH, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "800000.0 - 1400000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Job Description:**\n\n**Role Summary**\n\nWe are looking for a skilled **Java** **Spring Boot Developers** to design, develop, and maintain scalable web applications. The ideal candidate will have strong backend expertise in Java technologies along with solid frontend developmen...",
+    "job_link": "https://in.indeed.com/viewjob?jk=7a8985a665482f91"
+  },
+  {
+    "id": "job-fc460e3f",
+    "title": "Full Stack Software Developer",
+    "company": "EduSkills Foundation",
+    "location": "OR, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "300000.0 - 800000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Job Description:**\n\nWe are actively looking for a dynamic Full Stack Developer to join EduSkills Foundation. This is an exciting opportunity to build impactful educational technology and drive innovation in a fast-paced development environment. The ideal candidate will be a ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=be741a9536136768"
+  },
+  {
+    "id": "job-0411581f",
+    "title": "Senior Full Stack Developer",
+    "company": "Verolt Technologies Pvt Ltd",
+    "location": "MH, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "1000000.0 - 2500000.0 INR",
+    "posted_date": "Recently",
+    "description": "**The opportunity**\n\nYou will join an established product team as a senior engineer and own features end to end: from refining the requirement with the Product Manager, through design with the Software Architect, to a tested, secure and monitored release in Azure. This is a de...",
+    "job_link": "https://in.indeed.com/viewjob?jk=c38a46b76ca1e35a"
+  },
+  {
+    "id": "job-89447e71",
+    "title": "Software Engineer – Platform and Support",
+    "company": "Next XR India",
+    "location": "Remote, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "2000000.0 - 2500000.0 INR",
+    "posted_date": "Recently",
+    "description": "Job Title: Software Engineer – Platform and Support\n\n**Company:** ExeQuantum  \n**Location:** India  \n**Employment Type:** Full-time, Permanent  \n**Experience:** 4–6 Years  \n**CTC:** ₹20–25 LPA + On-call Allowance  \n**Working Days:** Monday to Friday  \n**Working Hours:** 12:00 ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=e6823e4215e500a1"
+  },
+  {
+    "id": "job-77ff9604",
+    "title": "DEVELOPER L1",
+    "company": "Wipro",
+    "location": "HR, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**Job Title:** **DEVELOPER L1**\n===============================\n\nCity: Gurugram\n\nState/Province: Haryana\n\nPosting Start Date: 12/21/26\n\nWipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting company focused on building innovative sol...",
+    "job_link": "https://in.indeed.com/viewjob?jk=065a5516c3f2b509"
+  },
+  {
+    "id": "job-a02e888d",
+    "title": "Associate Software Developer",
+    "company": "APPKODE LABS",
+    "location": "PB, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "277000.0 - 420000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Role Overview**\n\nWe are seeking a motivated and detail-oriented **Software Developer** to design, build, test, and maintain scalable web and software applications. In this role, you will collaborate closely with cross-functional teams to translate business requirements into ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=056c8fbff585acbf"
+  },
+  {
+    "id": "job-954fec32",
+    "title": "Application Engineer - Pumps and Valves",
+    "company": "Benten Dynamics",
+    "location": "TN, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "300000.0 - 330000.0 INR",
+    "posted_date": "Recently",
+    "description": "**About the Role**\n\nWe are looking for an Application Engineer to understand customer requirements and prepare, send, and track quotations for pumps and valves.\n\n**Key Responsibilities**\n\n* Review and clearly understand customer requirements.\n* Evaluate requirements against th...",
+    "job_link": "https://in.indeed.com/viewjob?jk=fe758893d8236f94"
+  },
+  {
+    "id": "job-39494a84",
+    "title": "Software Engineer",
+    "company": "Pathfinder Business Analysis Private Limited",
+    "location": "TN, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "**Experience:** 5+ Years\n\n**Location:** Coimbatore\n\n**Employment Type:** Full-Time\n\n**Job Description:**\n\nWe are looking for a skilled Software Engineer with 5+ years of hands-on experience in .NET, .NET MVC, ReactJS, NodeJS, and SQL to design, develop, and maintain scalable w...",
+    "job_link": "https://in.indeed.com/viewjob?jk=5dd459e109a7993d"
+  },
+  {
+    "id": "job-fa0aa942",
+    "title": "Intern - Air Quality",
+    "company": "World Resources Institute",
+    "location": "Remote, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "25000.0 - 25000.0 INR",
+    "posted_date": "Recently",
+    "description": "**About us:**\n\nWRI India, an independent knowledge organisation registered as India Resources Trust, provides objective information and practical proposals to foster environmentally sound and socially equitable development. Through research, analysis, and recommendations, WRI ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=04c54de60ec3ed22"
+  },
+  {
+    "id": "job-4c733717",
+    "title": "Lead Developer",
+    "company": "ITP Software India Pvt Ltd",
+    "location": "TS, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "1100000.0 - 1200000.0 INR",
+    "posted_date": "Recently",
+    "description": "About the Role\n\nWe are looking for an experienced and technically strong Lead Full-Stack Developer to lead the development of our News Desk ERP platform. The platform is designed to streamline newsroom operations, including news assignments, article creation, editing, fact-che...",
+    "job_link": "https://in.indeed.com/viewjob?jk=fc5ca924950510bd"
+  },
+  {
+    "id": "job-b75ac0af",
+    "title": "Mechanical Sales and Application Engineer",
+    "company": "Addonix Technologies",
+    "location": "MH, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "40000.0 - 70000.0 INR",
+    "posted_date": "Recently",
+    "description": "B.E Mechanical Sales\n\nManufacturing industry background\n\nField Sales\n\nSoftware Sales\n\nPay: ₹40,000.00 - ₹70,000.00 per month\n\nWork Location: In person",
+    "job_link": "https://in.indeed.com/viewjob?jk=fc8f80f19dd3fc75"
+  },
+  {
+    "id": "job-a3435aa4",
+    "title": "Field Engineer UAV Syatems | 1+ Years |",
+    "company": "Posimind Consulting",
+    "location": "Remote, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "400000.0 - 800000.0 INR",
+    "posted_date": "Recently",
+    "description": "Position- UAV Fiels Engineer Systems\n\nExperience - 1+ Years\n\nLocation- Remote\n\nJob description:\n\n* Conduct field trials, demonstrations, and Acceptance Test Procedures (ATPs) for UAV systems and associated equipment.\n* Ensure system readiness, including hardware, software, acc...",
+    "job_link": "https://in.indeed.com/viewjob?jk=58786693c607bff4"
+  },
+  {
+    "id": "job-3cf6a9f6",
+    "title": "SDE-3 Fullstack Engineer",
+    "company": "Quabrick",
+    "location": "KA, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "7000000.0 - nan INR",
+    "posted_date": "Recently",
+    "description": "About the role :\n\nWe are looking for a SDE-3 Fullstack Engineer — Agentic AI to help define how production AI agents are architected,\n\nevaluated and operated.\n\nYou’ll personally build critical systems while setting technical direction across teams.\n\nThe challenge isn't simply ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=55c1d61c1d801208"
   },
   {
     "id": "job-328f8555",
@@ -96,18 +312,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=f91214c3984d7940"
   },
   {
-    "id": "job-7c13501b",
-    "title": "SAP CPI Developer",
-    "company": "Khoj Information Technology, Inc.",
-    "location": "Remote, India",
-    "job_type": "Contract",
-    "experience": "Not specified",
-    "salary": "nan - 2500000.0 INR",
-    "posted_date": "Recently",
-    "description": "Key responsibilities\n\n* Integration flows: Develop and maintain iFlows in SAP CPI, connecting SAP and non-SAP\n\napplications with synchronous and asynchronous patterns.\n\n* Adapters: Configure SFTP, SOAP, REST, HTTP, OData, IDoc and JDBC.\n\n* Mapping: Build graphical message mapp...",
-    "job_link": "https://in.indeed.com/viewjob?jk=74fb52739eda953d"
-  },
-  {
     "id": "job-d8f8ee3a",
     "title": "Data Networking Pre-Sales Engineer Design",
     "company": "NUDES Architectures",
@@ -118,18 +322,6 @@
     "posted_date": "Recently",
     "description": "**Key Requirements:**\n\nPlease Note : candidates have relevant **Data Networking Pre-Sales and Solution Design experience**, rather than only network support or troubleshooting experience.\n\n* Strong knowledge of networking technologies, including Routing, Switching, LAN, WAN, W...",
     "job_link": "https://in.indeed.com/viewjob?jk=f3c2cf4f94fab6b2"
-  },
-  {
-    "id": "job-cc98c203",
-    "title": "Developer I",
-    "company": "United Airlines",
-    "location": "KA, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "Achieving our goals starts with supporting yours. With operations spanning over 50 countries and service to more than 120 international destinations, United invites you to be part of a global network that connects people, cultures, and ideas.\n\nAs a member of our international ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=dfa3f6c93d07f71d"
   },
   {
     "id": "job-b7a353d5",
@@ -144,18 +336,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=3548bd53b65d1784"
   },
   {
-    "id": "job-a17d50a9",
-    "title": "Sales Engineer",
-    "company": "Plasma Induction (India) Pvt. Ltd.",
-    "location": "WB, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "40000.0 - 75000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Education:**\n\nEngineer (Electrical) shall be Preferred\n\nLocation - Kolkata\n\nRoles and Responsibility :\n\n* Understanding the target markets, including industry, company, company contacts and convert them in business\n* Lead generation and handling technical and commercial quer...",
-    "job_link": "https://in.indeed.com/viewjob?jk=c5dd40653260e691"
-  },
-  {
     "id": "job-797ed0e4",
     "title": "Engineer - Instrumentation",
     "company": "Maa Kudargarhi Group",
@@ -166,90 +346,6 @@
     "posted_date": "Recently",
     "description": "* Carry out preventive, predictive and breakdown maintenance of instrumentation equipment.\n* Install, calibrate and troubleshoot field instruments such as pressure, temperature, flow and level transmitters.\n* Maintain and troubleshoot control valves, pneumatic actuators, solen...",
     "job_link": "https://in.indeed.com/viewjob?jk=e8fb54bac250475b"
-  },
-  {
-    "id": "job-ba17b3ac",
-    "title": "Full Stack Developer - Java / Spring boot/ Java Script",
-    "company": "Transdigital Technology Services",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "800000.0 - 1400000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Job Description:**\n\n**Role Summary**\n\nWe are looking for a skilled **Java** **Spring Boot Developers** to design, develop, and maintain scalable web applications. The ideal candidate will have strong backend expertise in Java technologies along with solid frontend developmen...",
-    "job_link": "https://in.indeed.com/viewjob?jk=7a8985a665482f91"
-  },
-  {
-    "id": "job-e53f281f",
-    "title": "Full Stack Software Developer",
-    "company": "EduSkills Foundation",
-    "location": "OR, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "300000.0 - 800000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Job Description:**\n\nWe are actively looking for a dynamic Full Stack Developer to join EduSkills Foundation. This is an exciting opportunity to build impactful educational technology and drive innovation in a fast-paced development environment. The ideal candidate will be a ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=be741a9536136768"
-  },
-  {
-    "id": "job-4705742c",
-    "title": "Software Engineer – Platform and Support",
-    "company": "Next XR India",
-    "location": "Remote, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "2000000.0 - 2500000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Title: Software Engineer – Platform and Support\n\n**Company:** ExeQuantum  \n**Location:** India  \n**Employment Type:** Full-time, Permanent  \n**Experience:** 4–6 Years  \n**CTC:** ₹20–25 LPA + On-call Allowance  \n**Working Days:** Monday to Friday  \n**Working Hours:** 12:00 ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=e6823e4215e500a1"
-  },
-  {
-    "id": "job-eeeaf82a",
-    "title": "Senior Full Stack Developer",
-    "company": "Verolt Technologies Pvt Ltd",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "1000000.0 - 2500000.0 INR",
-    "posted_date": "Recently",
-    "description": "**The opportunity**\n\nYou will join an established product team as a senior engineer and own features end to end: from refining the requirement with the Product Manager, through design with the Software Architect, to a tested, secure and monitored release in Azure. This is a de...",
-    "job_link": "https://in.indeed.com/viewjob?jk=c38a46b76ca1e35a"
-  },
-  {
-    "id": "job-1be0c538",
-    "title": "Software Engineer",
-    "company": "Pathfinder Business Analysis Private Limited",
-    "location": "TN, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "**Experience:** 5+ Years\n\n**Location:** Coimbatore\n\n**Employment Type:** Full-Time\n\n**Job Description:**\n\nWe are looking for a skilled Software Engineer with 5+ years of hands-on experience in .NET, .NET MVC, ReactJS, NodeJS, and SQL to design, develop, and maintain scalable w...",
-    "job_link": "https://in.indeed.com/viewjob?jk=5dd459e109a7993d"
-  },
-  {
-    "id": "job-4b340c71",
-    "title": "Intern - Air Quality",
-    "company": "World Resources Institute",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "25000.0 - 25000.0 INR",
-    "posted_date": "Recently",
-    "description": "**About us:**\n\nWRI India, an independent knowledge organisation registered as India Resources Trust, provides objective information and practical proposals to foster environmentally sound and socially equitable development. Through research, analysis, and recommendations, WRI ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=04c54de60ec3ed22"
-  },
-  {
-    "id": "job-bce1e652",
-    "title": "Lead Developer",
-    "company": "ITP Software India Pvt Ltd",
-    "location": "TS, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "1100000.0 - 1200000.0 INR",
-    "posted_date": "Recently",
-    "description": "About the Role\n\nWe are looking for an experienced and technically strong Lead Full-Stack Developer to lead the development of our News Desk ERP platform. The platform is designed to streamline newsroom operations, including news assignments, article creation, editing, fact-che...",
-    "job_link": "https://in.indeed.com/viewjob?jk=fc5ca924950510bd"
   },
   {
     "id": "job-6b94e73d",
@@ -264,18 +360,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=5800088d45d3f68c"
   },
   {
-    "id": "job-71560c0e",
-    "title": "Mechanical Sales and Application Engineer",
-    "company": "Addonix Technologies",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "40000.0 - 70000.0 INR",
-    "posted_date": "Recently",
-    "description": "B.E Mechanical Sales\n\nManufacturing industry background\n\nField Sales\n\nSoftware Sales\n\nPay: ₹40,000.00 - ₹70,000.00 per month\n\nWork Location: In person",
-    "job_link": "https://in.indeed.com/viewjob?jk=fc8f80f19dd3fc75"
-  },
-  {
     "id": "job-54c6bbc2",
     "title": "Senior Java Developer",
     "company": "ANTINO LABS PRIVATE LIMITED",
@@ -288,18 +372,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=dd8685bc4bffb690"
   },
   {
-    "id": "job-f206a08c",
-    "title": "Field Engineer UAV Syatems | 1+ Years |",
-    "company": "Posimind Consulting",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "400000.0 - 800000.0 INR",
-    "posted_date": "Recently",
-    "description": "Position- UAV Fiels Engineer Systems\n\nExperience - 1+ Years\n\nLocation- Remote\n\nJob description:\n\n* Conduct field trials, demonstrations, and Acceptance Test Procedures (ATPs) for UAV systems and associated equipment.\n* Ensure system readiness, including hardware, software, acc...",
-    "job_link": "https://in.indeed.com/viewjob?jk=58786693c607bff4"
-  },
-  {
     "id": "job-3a23094d",
     "title": "Java Developer",
     "company": "MaxOtechs",
@@ -310,18 +382,6 @@
     "posted_date": "Recently",
     "description": "Hiring: Java Developer – Canada\n\nWe’re looking for a Java Developer with 3–4 years of experience in backend development for a full-time, onsite role in Canada.\n\nJob details\n\nPosition : Java Developer\n\nLocation : Canada\n\nExperience : 2 years\n\nEmployment type : Full-time\n\nWork m...",
     "job_link": "https://in.indeed.com/viewjob?jk=558a5e9dfac95ade"
-  },
-  {
-    "id": "job-b9e7a0c0",
-    "title": "Product Engineer - Full Stack Developer",
-    "company": "GENUS DEPARTMENTAL STORE",
-    "location": "DL, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "480000.0 - 650000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Why this role exists**\n\nWe are building a production-grade SaaS used by manufacturing teams to monitor and improve operations. We are looking for a strong engineer who wants to grow into a product-thinking role and already has experience guiding other developers. This role s...",
-    "job_link": "https://in.indeed.com/viewjob?jk=d6abfd0764cb3fe4"
   },
   {
     "id": "job-ae088d9a",
@@ -370,30 +430,6 @@
     "posted_date": "Recently",
     "description": "* We are looking for talents for C/C. Talents can be anywhere between 3 to 15 years of experience.\n* We are looking at profiles who fit into the engineering stream. We are looking at developers and senior developers who are technically strong, hands on in respective technologi...",
     "job_link": "https://in.indeed.com/viewjob?jk=d99e7bad362e1b6c"
-  },
-  {
-    "id": "job-5b37e949",
-    "title": "DEVELOPER L1",
-    "company": "Wipro",
-    "location": "HR, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "**Job Title:** **DEVELOPER L1**\n===============================\n\nCity: Gurugram\n\nState/Province: Haryana\n\nPosting Start Date: 12/21/26\n\nWipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting company focused on building innovative sol...",
-    "job_link": "https://in.indeed.com/viewjob?jk=065a5516c3f2b509"
-  },
-  {
-    "id": "job-f79d3402",
-    "title": "Associate Software Developer",
-    "company": "APPKODE LABS",
-    "location": "PB, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "277000.0 - 420000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Role Overview**\n\nWe are seeking a motivated and detail-oriented **Software Developer** to design, build, test, and maintain scalable web and software applications. In this role, you will collaborate closely with cross-functional teams to translate business requirements into ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=056c8fbff585acbf"
   },
   {
     "id": "job-80029f17",
@@ -1162,41 +1198,5 @@
     "posted_date": "Recently",
     "description": "Job Description – UiPath Developer\n\n**Job Title:** UiPath Developer  \n**Department:** IT / Software Development  \n**Experience:** 3 to 5 years  \n**Employment Type:** Full-Time\n\n1. Job Overview\n\nWe are looking for an experienced and skilled **UiPath Developer** to join our team...",
     "job_link": "https://in.indeed.com/viewjob?jk=5c667c40525808ac"
-  },
-  {
-    "id": "job-3c4a2661",
-    "title": "Software Tester",
-    "company": "App Innovation Technologies",
-    "location": "TN, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "15000.0 - 20000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Description – Software Tester (Fresher)\n\n**Company Name:** App Innovation Technologies  \n**Position:** Software Tester / QA Tester  \n**Experience:** Fresher (0–1 Year)  \n**Salary:** ₹15,000 – ₹20,000 per month  \n**Employment Type:** Full-Time\n\nJob Overview\n\nWe are looking ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=ea614a33f2d832f7"
-  },
-  {
-    "id": "job-cd7e31ed",
-    "title": "PLC Engineer",
-    "company": "Perssist Corp",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "40000.0 - 60000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Responsibilities\n\nAssist in preparing electrical circuit diagrams, wiring diagrams, and control panel layouts.\n\nPrepare electrical drawings using AutoCAD Electrical / EPLAN.\n\nAssist in selecting electrical components such as MCBs, MCCBs, contactors, relays, SMPS, sensors, ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=c2f17e884492d36e"
-  },
-  {
-    "id": "job-eb210d9e",
-    "title": "UiPath Developer",
-    "company": "Talentxo",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "80000.0 - 100000.0 INR",
-    "posted_date": "Recently",
-    "description": "Roles & Responsibilities\n\nKey Responsibilities\n\n* Develop RPA workflows and bots using UiPath Studio based on approved design documents\n\n* Configure and manage processes within UiPath Orchestrator\n\n* Conduct unit testing and support UAT for developed automations\n\n* Troubleshoo...",
-    "job_link": "https://in.indeed.com/viewjob?jk=8259e3497601c291"
   }
 ]
