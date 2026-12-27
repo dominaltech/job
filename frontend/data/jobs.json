@@ -1,6 +1,126 @@
 [
   {
-    "id": "job-61e2fae0",
+    "id": "job-77e0332e",
+    "title": "Software Engineer",
+    "company": "Scholarship Wallah",
+    "location": "Remote, India",
+    "job_type": "Parttime, fulltime",
+    "experience": "Not specified",
+    "salary": "nan - 90000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Software Engineer – AWS & Android App Development (Remote)**\n\nWe are looking for a skilled and self-motivated Software Engineer with strong expertise in AWS Cloud Infrastructure and Android App Development. The ideal candidate should be capable of independently developing, d...",
+    "job_link": "https://in.indeed.com/viewjob?jk=04796c4f04a0a140"
+  },
+  {
+    "id": "job-b43853df",
+    "title": "Remote Sales Associate – Performance-Based",
+    "company": "Forever Wellness",
+    "location": "Remote, India",
+    "job_type": "Parttime, fulltime",
+    "experience": "Not specified",
+    "salary": "11000.0 - 37000.0 INR",
+    "posted_date": "Recently",
+    "description": "We are looking for motivated individuals to join our remote sales team. This position involves communicating with prospective customers, understanding their requirements, and assisting them with suitable products or services. 100% work from home. Performance-based earning oppo...",
+    "job_link": "https://in.indeed.com/viewjob?jk=13a3e24ec8fd25c6"
+  },
+  {
+    "id": "job-eb16a97a",
+    "title": "Wordpress Developer",
+    "company": "ACROBAT FITNESS PVT LTD",
+    "location": "Remote, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "30000.0 - 50000.0 INR",
+    "posted_date": "Recently",
+    "description": "we require professional and experienced\n\nPay: ₹30,000.00 - ₹50,000.00 per month\n\nWork Location: Remote",
+    "job_link": "https://in.indeed.com/viewjob?jk=4b585c68229e15f7"
+  },
+  {
+    "id": "job-5cb6b85e",
+    "title": "Full Stack Developer",
+    "company": "Varka Solar",
+    "location": "Remote, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "40000.0 - 70000.0 INR",
+    "posted_date": "Recently",
+    "description": "Vishtik is hiring a Full Stack Developer with 4–5 years of experience building production SaaS, CRM, or ERP products.\n\nAbout the role  \nYou will build and run features end-to-end: interface, APIs, database, and deployment. You will work mainly with React, Next.js, TypeScript, ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=2deed77d4ca9d117"
+  },
+  {
+    "id": "job-aaeab823",
+    "title": "Full Stack Developer",
+    "company": "Voice of India",
+    "location": "Remote, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "nan - nan nan",
+    "posted_date": "Recently",
+    "description": "We are looking for a skilled **Full Stack Developer** to design, develop, and maintain scalable web applications. You will be responsible for the end-to-end software development lifecycle—from building responsive user interfaces to developing robust server-side logic and manag...",
+    "job_link": "https://in.indeed.com/viewjob?jk=4bce734d997a23af"
+  },
+  {
+    "id": "job-11140e62",
+    "title": "Service Engineer",
+    "company": "aone copier services",
+    "location": "UP, India",
+    "job_type": "Fulltime, volunteer, internship",
+    "experience": "Not specified",
+    "salary": "25000.0 - 30000.0 INR",
+    "posted_date": "Recently",
+    "description": "**SERVICE ENGINEER**\n\n**Job Locations After Successful Training**: **Mumbai | Pune | Hyderabad | Chennai | Kolkata | Jaipur**\n\n**AONE COPIER SERVICES PVT. LTD.**\n\n**Job Role:** Field Service Engineer – Photocopier & Printer Repair\n\nWe are looking for enthusiastic candidates wh...",
+    "job_link": "https://in.indeed.com/viewjob?jk=a56dab27377675df"
+  },
+  {
+    "id": "job-46966d3c",
+    "title": "Graduate Engineering Trainee (GET)",
+    "company": "GLOBAL RECLAIM RUBBER PRIVATE LIMITED",
+    "location": "OR, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "290000.0 - 650000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Role & Responsibilities:**\n\n* Assist in day-to-day production/manufacturing operations on the shop floor\n* Support execution of mechanical & electrical maintenance activities\n* Work closely with senior engineers on process improvement, quality control, and machine troublesho...",
+    "job_link": "https://in.indeed.com/viewjob?jk=b0a49be30012f71b"
+  },
+  {
+    "id": "job-d57a6750",
+    "title": "Production Engineer",
+    "company": "Kipra Electricals Pvt. Ltd.",
+    "location": "DD, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "58000.0 - 65000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Job Title: Production Engineer: - 01 (DEE/ BE Electrical Only )**\n\n**Experience:** 8–9 Years in Engineering Manufacturing Industry  \n**Qualification:** DEE / BE Electrical Only  \n**Industry:** Engineering Manufacturing Industry  \n**CTC:** Up to 7 to 8 LPA\n\n**Location: -** HE...",
+    "job_link": "https://in.indeed.com/viewjob?jk=46dd7237a1298548"
+  },
+  {
+    "id": "job-bb105b16",
+    "title": "Full Stack Developer",
+    "company": "Skilledge Digital Agency",
+    "location": "Remote, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "5000.0 - 5000.0 INR",
+    "posted_date": "Recently",
+    "description": "* Proven ability to replicate complex UI/UX designs.\n* Experience with **responsive design** and **cross-browser compatibility**.\n* Support testing and deployment of full-stack features.\n* Build chatbot page with input field, chat history, and API integration.\n* Develop admin ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=5d1ee1a0b12afb02"
+  },
+  {
+    "id": "job-74015f88",
+    "title": "SENIOR ENGINEER – PROJECTS (INFRASTRUCTURE)",
+    "company": "BBG INDIA",
+    "location": "AP, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "700000.0 - 1000000.0 INR",
+    "posted_date": "Recently",
+    "description": "**A\\*.** Project Execution & Site Supervision\\*\n\n- Supervise infrastructure development works across allocated BBG projects, particularly in and around Bhogapuram, Monitor execution of internal roads, drainage systems, water supply, electrical infrastructure, compound walls an...",
+    "job_link": "https://in.indeed.com/viewjob?jk=fdfc01fe5f299b1f"
+  },
+  {
+    "id": "job-f909ac5f",
     "title": "Senior Electrical Engineer",
     "company": "Advanced Sports Technologies",
     "location": "DL, India",
@@ -12,7 +132,79 @@
     "job_link": "https://in.indeed.com/viewjob?jk=384ab6ef40d06d9b"
   },
   {
-    "id": "job-2b01355c",
+    "id": "job-e0ae21bd",
+    "title": "ERP NEXT DEVELOPER FRESHERS AND EXPERIENCED ARE WELCOME",
+    "company": "ednyan softtech systems",
+    "location": "MH, India",
+    "job_type": "Parttime, fulltime",
+    "experience": "Not specified",
+    "salary": "14000.0 - 66000.0 INR",
+    "posted_date": "Recently",
+    "description": "Frappe ERPNext & Healthcare Integration Developers (Pune / Hybrid or On-Premise)\n\n**About the Role**\n\nWe are building a unified on-premise hospital management hub on **Frappe ERPNext + Marley Healthcare**, paired with a custom **Donor Management** app (including document scan/...",
+    "job_link": "https://in.indeed.com/viewjob?jk=8b4af71fd032561b"
+  },
+  {
+    "id": "job-31c278c3",
+    "title": "Full Stack Developer",
+    "company": "Recons Power Equipments Pvt. Ltd",
+    "location": "HR, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "25000.0 - 35000.0 INR",
+    "posted_date": "Recently",
+    "description": "Key Responsibilities\n\n- Identify, evaluate and implement suitable software applications across various departments of the organization.\n\n- Understand departmental requirements and configure software systems according to business processes.\n\n- Manage software implementation, in...",
+    "job_link": "https://in.indeed.com/viewjob?jk=a7ba10974fe07455"
+  },
+  {
+    "id": "job-7304cd3c",
+    "title": "Automation Engineer",
+    "company": "LOGITECH CONTROLS",
+    "location": "DL, India",
+    "job_type": "Parttime",
+    "experience": "Not specified",
+    "salary": "nan - 3000.0 INR",
+    "posted_date": "Recently",
+    "description": "**Part-Time / Full-time Automation Engineer – PLC Programmer**\n\n**Company:** Logitech Controls  \n**Location:** Delhi NCR  \n**Job Type:** Part-Time / Freelance / Project-Based\n\n**About Logitech Controls**\n\n*Logitech Controls is an industrial automation and control solutions com...",
+    "job_link": "https://in.indeed.com/viewjob?jk=7cd64f2df759db7d"
+  },
+  {
+    "id": "job-707029b1",
+    "title": "Full Stack Developer",
+    "company": "Travels2020",
+    "location": "TN, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "20000.0 - 50000.0 INR",
+    "posted_date": "Recently",
+    "description": "Job Overview\n\nWe are looking for a skilled and enthusiastic **Full Stack Developer** with hands-on experience in PHP, Laravel, Python, and Mobile Application Development.\n\nThe candidate will be responsible for designing, developing, maintaining, and enhancing web applications,...",
+    "job_link": "https://in.indeed.com/viewjob?jk=42da8a614d1e03d0"
+  },
+  {
+    "id": "job-99357c6f",
+    "title": "Quality Inspection Engineer",
+    "company": "Inspax Inspection and Certification Consultants",
+    "location": "AP, India",
+    "job_type": "Nan",
+    "experience": "Not specified",
+    "salary": "1500.0 - 5000.0 INR",
+    "posted_date": "Recently",
+    "description": "INSPAX INSPECTION & CERTIFICATION CONSULTANTS LLP JOB DESCRIPTION FREELANCE INSPECTION ENGINEER Job Type: Freelance / Project-Based Work Location: Amaravati (Andhra Pradesh) Site Deployment Job Overview We are looking for experienced Freelance Inspection Engineers for project-...",
+    "job_link": "https://in.indeed.com/viewjob?jk=7300cf7d366d2e1c"
+  },
+  {
+    "id": "job-0ecfce34",
+    "title": "Website Developer",
+    "company": "Digistat Solutions",
+    "location": "TN, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "10000.0 - 47000.0 INR",
+    "posted_date": "Recently",
+    "description": "Web Developer\n\n**Experience:** 2–3 Years  \n**Employment Type:** Full-Time  \n**Department:** Web Development\n\nJob Description\n\nWe are looking for a skilled and creative **Web Developer** with 2–3 years of experience in developing responsive, user-friendly and dynamic websites. ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=416f54138c05b56f"
+  },
+  {
+    "id": "job-03e877af",
     "title": "ERPNext Developer",
     "company": "Rajlaxmi Solution Private Limited",
     "location": "MH, India",
@@ -22,6 +214,90 @@
     "posted_date": "Recently",
     "description": "Job Description – Junior ERPNext Developer\n\nExperience: 6 Months to 1 Year  \nEmployment Type: Full-Time\n\nJob Summary:\n\nWe are looking for a Junior ERPNext Developer with 6 months to 1 year of experience in ERPNext and the Frappe Framework to develop, customize, and maintain ER...",
     "job_link": "https://in.indeed.com/viewjob?jk=ef082f5a432041e6"
+  },
+  {
+    "id": "job-b9be7196",
+    "title": "fresher electronics engineer",
+    "company": "Moseta",
+    "location": "UP, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "20000.0 - 60000.0 INR",
+    "posted_date": "Recently",
+    "description": "We are currently looking for an Electronics Engineer to join our team. This position is open to freshers as well as experienced candidates who possess a strong foundation in electronic fundamentals. Key Qualifications & Requirements: - Strong knowledge of basic electronics, in...",
+    "job_link": "https://in.indeed.com/viewjob?jk=e7abab3c34d3c8ff"
+  },
+  {
+    "id": "job-fc227be3",
+    "title": "Technical Evangelist",
+    "company": "Visnaix Private Limited",
+    "location": "Remote, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "600000.0 - 1200000.0 INR",
+    "posted_date": "Recently",
+    "description": "Job Opening: Technical Evangelist\n\nCompany: Visnaix\n\nDepartment: Office of the CTO\n\nEmployment Type: Full-time\n\nWork Mode: Remote (Work from Home) with frequent domestic and international travel\n\nExperience: Freshers and experienced professionals\n\nReporting To: Chief Technolog...",
+    "job_link": "https://in.indeed.com/viewjob?jk=374acec350ff49b1"
+  },
+  {
+    "id": "job-667f2e47",
+    "title": "Backend Developer",
+    "company": "Zenture IT Solutions",
+    "location": "MH, India",
+    "job_type": "Parttime, fulltime, internship",
+    "experience": "Not specified",
+    "salary": "374000.0 - 1700000.0 INR",
+    "posted_date": "Recently",
+    "description": "* **Server-Side Development:** Design, develop, and maintain robust server-side applications, business logic, and microservices.\n* ​**API Design & Integration:** Build, document, and maintain secure RESTful or GraphQL APIs for frontend applications and external partners; integ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=56a6a9e59efe31d4"
+  },
+  {
+    "id": "job-a054070c",
+    "title": "Embedded Systems Intern ESP 32 & Display Development",
+    "company": "Roi Chess Academy",
+    "location": "Remote, India",
+    "job_type": "Parttime, fulltime, contract, internship",
+    "experience": "Not specified",
+    "salary": "10000.0 - 15000.0 INR",
+    "posted_date": "Recently",
+    "description": "We are developing a compact interactive learning device and seeking an embedded systems intern to help build and test a working prototype. You will collaborate with our software developer on display interfaces, device controls, local storage and Wi-Fi connectivity.\n\n**Responsi...",
+    "job_link": "https://in.indeed.com/viewjob?jk=b0110b224167bb25"
+  },
+  {
+    "id": "job-e720ae6e",
+    "title": "Electrical Engineer Trainee",
+    "company": "Cablo Tech",
+    "location": "KL, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "40000.0 - 50000.0 INR",
+    "posted_date": "Recently",
+    "description": "We are looking for motivated and enthusiastic Electrician Engineer Trainees to join our team in Qatar. This opportunity is suitable for fresh graduates and candidates with up to 2 years of experience who are interested in developing their careers in electrical engineering and ...",
+    "job_link": "https://in.indeed.com/viewjob?jk=0fefc2545e922a7e"
+  },
+  {
+    "id": "job-c0a7eec9",
+    "title": "UI Developer",
+    "company": "Xeroadss Pvt Ltd",
+    "location": "UP, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "1107000.0 - 2810000.0 INR",
+    "posted_date": "Recently",
+    "description": "Job Title: UI Developer / Front-End Developer\n\n**Experience:** 4–11 Years (Flexible)\n\nJob Summary\n\nWe are looking for a skilled UI Developer responsible for designing and developing visually appealing, responsive, and user-friendly web interfaces. The ideal candidate should ha...",
+    "job_link": "https://in.indeed.com/viewjob?jk=d8e58b19e7f64cb6"
+  },
+  {
+    "id": "job-00e921d4",
+    "title": "Angular Developer",
+    "company": "Xeroadss Pvt Ltd",
+    "location": "UP, India",
+    "job_type": "Fulltime",
+    "experience": "Not specified",
+    "salary": "1000000.0 - 2500000.0 INR",
+    "posted_date": "Recently",
+    "description": "Job Summary\n\nWe are looking for a skilled Angular Developer responsible for designing, developing, and maintaining scalable, responsive, and high-performance web applications. The ideal candidate should have strong expertise in Angular, TypeScript, JavaScript, HTML5, CSS3, and...",
+    "job_link": "https://in.indeed.com/viewjob?jk=4d54f6ff377f67cd"
   },
   {
     "id": "job-9f07e18d",
@@ -34,30 +310,6 @@
     "posted_date": "Recently",
     "description": "**Roles and Responsibilities:**\n\n* Develop and maintain internal software applications using Java, Node.js, and MongoDB.\n* Convert existing Google Sheets into centralized web-based dashboards for all departments.\n* Develop department-wise dashboards and automate manual reporti...",
     "job_link": "https://in.indeed.com/viewjob?jk=028eacc239e7da87"
-  },
-  {
-    "id": "job-0fb48ba1",
-    "title": "Website Developer",
-    "company": "Digistat Solutions",
-    "location": "TN, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "10000.0 - 47000.0 INR",
-    "posted_date": "Recently",
-    "description": "Web Developer\n\n**Experience:** 2–3 Years  \n**Employment Type:** Full-Time  \n**Department:** Web Development\n\nJob Description\n\nWe are looking for a skilled and creative **Web Developer** with 2–3 years of experience in developing responsive, user-friendly and dynamic websites. ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=416f54138c05b56f"
-  },
-  {
-    "id": "job-42765650",
-    "title": "Automation Engineer",
-    "company": "LOGITECH CONTROLS",
-    "location": "DL, India",
-    "job_type": "Parttime",
-    "experience": "Not specified",
-    "salary": "nan - 3000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Part-Time / Full-time Automation Engineer – PLC Programmer**\n\n**Company:** Logitech Controls  \n**Location:** Delhi NCR  \n**Job Type:** Part-Time / Freelance / Project-Based\n\n**About Logitech Controls**\n\n*Logitech Controls is an industrial automation and control solutions com...",
-    "job_link": "https://in.indeed.com/viewjob?jk=7cd64f2df759db7d"
   },
   {
     "id": "job-bbf4bb8c",
@@ -82,18 +334,6 @@
     "posted_date": "Recently",
     "description": "**Job Summary:**  \nWe're looking for a Mechanical Engineering fresher who is interested in building a career in technical sales. The candidate will learn the products, understand customer requirements and support business growth.\n\n**Key Responsibilities:**\n\n* Learn the technic...",
     "job_link": "https://in.indeed.com/viewjob?jk=eb3d2adf1667f059"
-  },
-  {
-    "id": "job-d6243913",
-    "title": "Technical Evangelist",
-    "company": "Visnaix Private Limited",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "600000.0 - 1200000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Opening: Technical Evangelist\n\nCompany: Visnaix\n\nDepartment: Office of the CTO\n\nEmployment Type: Full-time\n\nWork Mode: Remote (Work from Home) with frequent domestic and international travel\n\nExperience: Freshers and experienced professionals\n\nReporting To: Chief Technolog...",
-    "job_link": "https://in.indeed.com/viewjob?jk=374acec350ff49b1"
   },
   {
     "id": "job-dad7eb79",
@@ -156,18 +396,6 @@
     "job_link": "https://in.indeed.com/viewjob?jk=b1c4deb7cf0f6d37"
   },
   {
-    "id": "job-f3ae1c9a",
-    "title": "Electrical Engineer Trainee",
-    "company": "Cablo Tech",
-    "location": "KL, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "40000.0 - 50000.0 INR",
-    "posted_date": "Recently",
-    "description": "We are looking for motivated and enthusiastic Electrician Engineer Trainees to join our team in Qatar. This opportunity is suitable for fresh graduates and candidates with up to 2 years of experience who are interested in developing their careers in electrical engineering and ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=0fefc2545e922a7e"
-  },
-  {
     "id": "job-85f02b21",
     "title": "IoT Developer",
     "company": "LAPAK",
@@ -190,18 +418,6 @@
     "posted_date": "Recently",
     "description": "**Experience:** 2 to 6 Years **Salary:** 13 LPA\n\n**Location:** Ahmedabad\n\n  \n\n**Job Description:**\n\n* Designing & developing applications in Liferay DXP portal platform\n* Portlets, Modules, and Portal Plugins custom development using Liferay SDK, IDE\n* Customizing Liferay OOB ...",
     "job_link": "https://in.indeed.com/viewjob?jk=122c50bf69758f2c"
-  },
-  {
-    "id": "job-84f439a4",
-    "title": "UI Developer",
-    "company": "Xeroadss Pvt Ltd",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "1107000.0 - 2810000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Title: UI Developer / Front-End Developer\n\n**Experience:** 4–11 Years (Flexible)\n\nJob Summary\n\nWe are looking for a skilled UI Developer responsible for designing and developing visually appealing, responsive, and user-friendly web interfaces. The ideal candidate should ha...",
-    "job_link": "https://in.indeed.com/viewjob?jk=cfb78ebede97b37d"
   },
   {
     "id": "job-c00fb5e8",
@@ -262,18 +478,6 @@
     "posted_date": "Recently",
     "description": "Job Title: ServiceNow Platform Developer\n\nExperience Level: Senior (6+ yrs), hands-on\n\nPurpose\n\nBuilds, integrates, and maintains the ServiceNow platform. One role covering every area of development, platform engineering, platform health assessment, and release execution. Lead...",
     "job_link": "https://in.indeed.com/viewjob?jk=b18083d4a260b936"
-  },
-  {
-    "id": "job-b7e6283b",
-    "title": "Angular Developer",
-    "company": "Xeroadss Pvt Ltd",
-    "location": "TS, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "1000000.0 - 2500000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Summary\n\nWe are looking for a skilled Angular Developer responsible for designing, developing, and maintaining scalable, responsive, and high-performance web applications. The ideal candidate should have strong expertise in Angular, TypeScript, JavaScript, HTML5, CSS3, and...",
-    "job_link": "https://in.indeed.com/viewjob?jk=14dba20128e3d0d2"
   },
   {
     "id": "job-b1505148",
@@ -528,30 +732,6 @@
     "job_link": "https://www.linkedin.com/jobs/view/4505223079"
   },
   {
-    "id": "job-3e8a348c",
-    "title": "ERP NEXT DEVELOPER FRESHERS AND EXPERIENCED ARE WELCOME",
-    "company": "ednyan softtech systems",
-    "location": "MH, India",
-    "job_type": "Parttime, fulltime",
-    "experience": "Not specified",
-    "salary": "14000.0 - 66000.0 INR",
-    "posted_date": "Recently",
-    "description": "Frappe ERPNext & Healthcare Integration Developers (Pune / Hybrid or On-Premise)\n\n**About the Role**\n\nWe are building a unified on-premise hospital management hub on **Frappe ERPNext + Marley Healthcare**, paired with a custom **Donor Management** app (including document scan/...",
-    "job_link": "https://in.indeed.com/viewjob?jk=8b4af71fd032561b"
-  },
-  {
-    "id": "job-8a91e5b7",
-    "title": "Graduate Engineering Trainee (GET)",
-    "company": "GLOBAL RECLAIM RUBBER PRIVATE LIMITED",
-    "location": "OR, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "290000.0 - 650000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Role & Responsibilities:**\n\n* Assist in day-to-day production/manufacturing operations on the shop floor\n* Support execution of mechanical & electrical maintenance activities\n* Work closely with senior engineers on process improvement, quality control, and machine troublesho...",
-    "job_link": "https://in.indeed.com/viewjob?jk=b0a49be30012f71b"
-  },
-  {
     "id": "job-b980265f",
     "title": "Full-Stack Developer (AWS Serverless and AI)",
     "company": "autom8task llc",
@@ -562,18 +742,6 @@
     "posted_date": "Recently",
     "description": "Remote, India (tier-3 cities encouraged) · Full-time contract, 40 hours a week · Paid every two weeks through Wise\n\nAbout the role\n\nAutom8Task is a US software company building AI and automation products for clinics and small businesses. We are hiring one hands-on developer to...",
     "job_link": "https://in.indeed.com/viewjob?jk=6bd2857a4b31c14e"
-  },
-  {
-    "id": "job-ce42fd3b",
-    "title": "Embedded Systems Intern ESP 32 & Display Development",
-    "company": "Roi Chess Academy",
-    "location": "Remote, India",
-    "job_type": "Parttime, fulltime, contract, internship",
-    "experience": "Not specified",
-    "salary": "10000.0 - 15000.0 INR",
-    "posted_date": "Recently",
-    "description": "We are developing a compact interactive learning device and seeking an embedded systems intern to help build and test a working prototype. You will collaborate with our software developer on display interfaces, device controls, local storage and Wi-Fi connectivity.\n\n**Responsi...",
-    "job_link": "https://in.indeed.com/viewjob?jk=b0110b224167bb25"
   },
   {
     "id": "job-45aa13ed",
@@ -742,54 +910,6 @@
     "posted_date": "Recently",
     "description": "nan",
     "job_link": "https://www.linkedin.com/jobs/view/4504900970"
-  },
-  {
-    "id": "job-c082e367",
-    "title": "Full Stack Developer",
-    "company": "Recons Power Equipments Pvt. Ltd",
-    "location": "HR, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "25000.0 - 35000.0 INR",
-    "posted_date": "Recently",
-    "description": "Key Responsibilities\n\n- Identify, evaluate and implement suitable software applications across various departments of the organization.\n\n- Understand departmental requirements and configure software systems according to business processes.\n\n- Manage software implementation, in...",
-    "job_link": "https://in.indeed.com/viewjob?jk=a7ba10974fe07455"
-  },
-  {
-    "id": "job-813f2493",
-    "title": "Full Stack Developer",
-    "company": "Travels2020",
-    "location": "TN, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "20000.0 - 50000.0 INR",
-    "posted_date": "Recently",
-    "description": "Job Overview\n\nWe are looking for a skilled and enthusiastic **Full Stack Developer** with hands-on experience in PHP, Laravel, Python, and Mobile Application Development.\n\nThe candidate will be responsible for designing, developing, maintaining, and enhancing web applications,...",
-    "job_link": "https://in.indeed.com/viewjob?jk=42da8a614d1e03d0"
-  },
-  {
-    "id": "job-5a70ac62",
-    "title": "Full Stack Developer",
-    "company": "Skilledge Digital Agency",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "5000.0 - 5000.0 INR",
-    "posted_date": "Recently",
-    "description": "* Proven ability to replicate complex UI/UX designs.\n* Experience with **responsive design** and **cross-browser compatibility**.\n* Support testing and deployment of full-stack features.\n* Build chatbot page with input field, chat history, and API integration.\n* Develop admin ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=5d1ee1a0b12afb02"
-  },
-  {
-    "id": "job-7501d19c",
-    "title": "Backend Developer",
-    "company": "Zenture IT Solutions",
-    "location": "MH, India",
-    "job_type": "Parttime, fulltime, internship",
-    "experience": "Not specified",
-    "salary": "374000.0 - 1700000.0 INR",
-    "posted_date": "Recently",
-    "description": "* **Server-Side Development:** Design, develop, and maintain robust server-side applications, business logic, and microservices.\n* ​**API Design & Integration:** Build, document, and maintain secure RESTful or GraphQL APIs for frontend applications and external partners; integ...",
-    "job_link": "https://in.indeed.com/viewjob?jk=56a6a9e59efe31d4"
   },
   {
     "id": "job-029973a0",
@@ -1078,125 +1198,5 @@
     "posted_date": "Recently",
     "description": "The selected candidates will undergo practical training in various engineering and production activities, gaining hands-on experience in shipyard operations, technical execution, quality control, and project coordination.  \n**Key Responsibilities**\n\n* Assist senior engineers i...",
     "job_link": "https://in.indeed.com/viewjob?jk=a79c0c420645838d"
-  },
-  {
-    "id": "job-c0e79171",
-    "title": "Software Engineer_Full_Stack",
-    "company": "Bosch",
-    "location": "TN, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "**Company Description**\n\n**Bosch Global Software Technologies Private Limited** is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+...",
-    "job_link": "https://in.indeed.com/viewjob?jk=d4374b191a109e59"
-  },
-  {
-    "id": "job-3fe1688b",
-    "title": "Sales and jewelry consultant",
-    "company": "Propelius technologies",
-    "location": "Remote, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "nan - 50000.0 INR",
-    "posted_date": "Recently",
-    "description": "About Dorata\n\nDorata makes custom fine jewellery. Customers bring their own design, a sketch, a Pinterest image or a photo, or pick from our design library, and we turn it into a finished piece in gold, diamonds or gemstones. Orders start at ₹1 lakh. We are early, testing dema...",
-    "job_link": "https://in.indeed.com/viewjob?jk=cfdb6a6196213eeb"
-  },
-  {
-    "id": "job-fd46005e",
-    "title": "Associate Software Engineer",
-    "company": "Flextrade",
-    "location": "MH, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "FlexTrade Systems is a provider of customized multi-asset execution and order management trading solutions for buy-side and sell-side financial institutions. Through deep client partnerships with some of the world's largest, most complex and demanding capital markets firms, we...",
-    "job_link": "https://in.indeed.com/viewjob?jk=3548bd53b65d1784"
-  },
-  {
-    "id": "job-fe9ba794",
-    "title": "Engineer Validation",
-    "company": "Mahindra & Mahindra Ltd",
-    "location": "TN, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "**Responsibilities & Key Deliverables**\n---------------------------------------\n\n1) Planning, execution, analysis and reporting of complete vehicle tests wrt Functional, Performance and Durability degradation.\n  \n2) Periodic Measurements, analysis and life prediction of vehicl...",
-    "job_link": "https://in.indeed.com/viewjob?jk=4a75bb2ef3d5dfa8"
-  },
-  {
-    "id": "job-91f93301",
-    "title": "Data Networking Pre-Sales Engineer Design",
-    "company": "NUDES Architectures",
-    "location": "KA, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "50600.0 - 60000.0 INR",
-    "posted_date": "Recently",
-    "description": "**Key Requirements:**\n\nPlease Note : candidates have relevant **Data Networking Pre-Sales and Solution Design experience**, rather than only network support or troubleshooting experience.\n\n* Strong knowledge of networking technologies, including Routing, Switching, LAN, WAN, W...",
-    "job_link": "https://in.indeed.com/viewjob?jk=f3c2cf4f94fab6b2"
-  },
-  {
-    "id": "job-e53ba1b0",
-    "title": "Project Engineer",
-    "company": "Ominnovative llp",
-    "location": "RJ, India",
-    "job_type": "Fulltime",
-    "experience": "Not specified",
-    "salary": "55000.0 - 90000.0 INR",
-    "posted_date": "Recently",
-    "description": "We are looking for an experienced and result-oriented Project Engineer with 10+ years of experience in the construction industry. The candidate will be responsible for planning, execution, monitoring, and successful completion of construction projects while ensuring quality st...",
-    "job_link": "https://in.indeed.com/viewjob?jk=66eef654eaadee0a"
-  },
-  {
-    "id": "job-fdc78209",
-    "title": "SAP CPI Developer",
-    "company": "Khoj Information Technology, Inc.",
-    "location": "Remote, India",
-    "job_type": "Contract",
-    "experience": "Not specified",
-    "salary": "nan - 2500000.0 INR",
-    "posted_date": "Recently",
-    "description": "Key responsibilities\n\n* Integration flows: Develop and maintain iFlows in SAP CPI, connecting SAP and non-SAP\n\napplications with synchronous and asynchronous patterns.\n\n* Adapters: Configure SFTP, SOAP, REST, HTTP, OData, IDoc and JDBC.\n\n* Mapping: Build graphical message mapp...",
-    "job_link": "https://in.indeed.com/viewjob?jk=74fb52739eda953d"
-  },
-  {
-    "id": "job-5fda42e2",
-    "title": "Flutter Developer",
-    "company": "Fast Trade Technologies Pvt. Ltd.",
-    "location": "Jaipur, Rajasthan, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "nan",
-    "job_link": "https://www.linkedin.com/jobs/view/4505215373"
-  },
-  {
-    "id": "job-b46a940f",
-    "title": "Sales Executive",
-    "company": "Toxeta lnnovation",
-    "location": "Pune City, Maharashtra, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "nan",
-    "job_link": "https://www.linkedin.com/jobs/view/4503884607"
-  },
-  {
-    "id": "job-771ef552",
-    "title": "Business Development Executive",
-    "company": "SwaasthAI",
-    "location": "Bhubaneswar, Odisha, India",
-    "job_type": "Nan",
-    "experience": "Not specified",
-    "salary": "nan - nan nan",
-    "posted_date": "Recently",
-    "description": "nan",
-    "job_link": "https://www.linkedin.com/jobs/view/4504219344"
   }
 ]
